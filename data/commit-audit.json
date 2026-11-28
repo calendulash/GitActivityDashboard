@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 11. 29. 03:11",
+  "updatedAt": "2026. 11. 29. 08:28",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -11257,6 +11257,29 @@
       "projectName": "2학년 2팀",
       "repo": "esuvean/PRESS-START_",
       "branch": "main",
+      "sha": "71a71a2570002125b6911465afc2d9e07a420208",
+      "message": "[FEAT] 게임(스크립트)최적화 1차",
+      "url": "https://github.com/esuvean/PRESS-START_/commit/71a71a2570002125b6911465afc2d9e07a420208",
+      "date": "2026-11-28T22:32:49Z",
+      "expectedGithub": "esuvean",
+      "actualGithub": "flexinja99",
+      "gitAuthorName": "flexinja",
+      "gitAuthorEmail": "hjgo927@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 549,
+        "deletions": 390,
+        "meaningful_change": 939,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 2팀",
+      "repo": "esuvean/PRESS-START_",
+      "branch": "main",
       "sha": "539f31db48f7f56829f484198c6cd980bac47e3d",
       "message": "[FEAT] 팝업 데이터 초기화 2",
       "url": "https://github.com/esuvean/PRESS-START_/commit/539f31db48f7f56829f484198c6cd980bac47e3d",
@@ -13526,29 +13549,6 @@
         "deletions": 605,
         "meaningful_change": 974,
         "meaningful_file_count": 2,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "2학년 2팀",
-      "repo": "esuvean/PRESS-START_",
-      "branch": "main",
-      "sha": "39a2df4ae3f63d8b31b91113d3ae51fd0fc863a5",
-      "message": "[feat].",
-      "url": "https://github.com/esuvean/PRESS-START_/commit/39a2df4ae3f63d8b31b91113d3ae51fd0fc863a5",
-      "date": "2026-10-09T08:04:41Z",
-      "expectedGithub": "esuvean",
-      "actualGithub": "flexinja99",
-      "gitAuthorName": "flexinja",
-      "gitAuthorEmail": "hjgo927@naver.com",
-      "verification": "mismatch",
-      "analysis": {
-        "changed_files": 6,
-        "additions": 54,
-        "deletions": 243,
-        "meaningful_change": 297,
-        "meaningful_file_count": 6,
         "suspicious_score": 0,
         "judgment": "정상"
       }
