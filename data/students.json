@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 11. 29. 13:05",
+  "updatedAt": "2026. 11. 29. 22:08",
   "students": [
     {
       "name": "2학년 1팀",
@@ -70,7 +70,7 @@
         },
         {
           "message": "[Feat] 영웅 승진 시스템 구현",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "11bced8",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/11bced870436181ec259737f5967a18c6fe6961b"
         }
@@ -88,7 +88,7 @@
       "status": "active",
       "weekly": [
         0,
-        1,
+        0,
         4,
         2,
         2,
@@ -116,7 +116,7 @@
         },
         {
           "message": "[Fix] 미션 위치 변경",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "867dd8e",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/867dd8e505a0353f612a2c6e57e30f5f079f6e91"
         },
@@ -136,21 +136,21 @@
       "repo": "yuseongmok/Delivery-service",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "8일 전",
+      "lastCommit": "9일 전",
       "status": "inactive",
       "weekly": [
         6,
-        12,
-        3,
+        13,
+        2,
         6,
-        7,
         8,
+        7,
         0
       ],
       "recent": [
         {
           "message": "[FIX] 레이싱 대사 수정",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "35c36db",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/35c36dba28bcd8ea639121425b58bb38f4076ada"
         },
@@ -174,7 +174,7 @@
         },
         {
           "message": "[Feat] 강탈 미션부터 소매치기 미션 UI와 기능 제작중",
-          "time": "11일 전",
+          "time": "12일 전",
           "sha": "6606844",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/66068444dbdf50ecd62284d4c051b5ed1d12b073"
         }
@@ -192,8 +192,8 @@
       "status": "inactive",
       "weekly": [
         6,
-        9,
-        13,
+        12,
+        10,
         0,
         2,
         2,
@@ -238,29 +238,35 @@
       "team": "esuvean",
       "github": "esuvean",
       "repo": "esuvean/PRESS-START_",
-      "commits": 2,
-      "activeDays": 1,
-      "lastCommit": "어제",
+      "commits": 3,
+      "activeDays": 2,
+      "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        5,
+        4,
         6,
         3,
         0,
         4,
         3,
-        2
+        3
       ],
       "recent": [
         {
+          "message": "[Feat] 챕터5 UI적용및 연출 넣기",
+          "time": "오늘",
+          "sha": "ad6af39",
+          "url": "https://github.com/esuvean/PRESS-START_/commit/ad6af39ec3743d441eaa5aa2c490651efda36102"
+        },
+        {
           "message": "[Feat] 챕터5 설정창 적용함",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "c752a68",
           "url": "https://github.com/esuvean/PRESS-START_/commit/c752a68b5b3a66d436b50e4ad6fc570ceb401193"
         },
         {
           "message": "[Feat] 26~30 UI 적용",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "721248e",
           "url": "https://github.com/esuvean/PRESS-START_/commit/721248ed8f117cd0c69954a49624ab0877f287cf"
         },
@@ -275,12 +281,6 @@
           "time": "13일 전",
           "sha": "4c2f810",
           "url": "https://github.com/esuvean/PRESS-START_/commit/4c2f810efecd54d464638c28e05053c38e7de8a2"
-        },
-        {
-          "message": "[Feat] 챕터5 UI 변경및 코드 변경",
-          "time": "13일 전",
-          "sha": "d6934ab",
-          "url": "https://github.com/esuvean/PRESS-START_/commit/d6934abf5cc2adcc66bdbf6d785685add06413bf"
         }
       ]
     },
@@ -292,21 +292,21 @@
       "repo": "Sine-aw/nohesitate",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "8일 전",
+      "lastCommit": "9일 전",
       "status": "inactive",
       "weekly": [
         1,
         2,
         1,
-        0,
+        1,
         2,
-        20,
+        19,
         0
       ],
       "recent": [
         {
           "message": "stage 3 fix",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "75fd882",
           "url": "https://github.com/Sine-aw/nohesitate/commit/75fd8827676e49c6ce1dce1c997c9c3159cbb7ab"
         },
@@ -344,7 +344,7 @@
       "repo": "simo07d7PG/Team_JJAMBBAP",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "8일 전",
+      "lastCommit": "9일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -358,31 +358,31 @@
       "recent": [
         {
           "message": "[Feat] 미니게임 설명을 처음 하는 사람 기준으로 보완",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "670f1ed",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/670f1edb428909dac22e882ab8e7f9844d0265c3"
         },
         {
           "message": "[Feat] 손님 인내도를 말풍선 대신 화면 상단에 표시",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "51731f5",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/51731f592e94758487f5eeaaae51532516a3cac0"
         },
         {
           "message": "[Fix] 로비 업적 목록이 패널에 맞지 않던 문제 수정",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "986b800",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/986b800031e831d75f752a8aae836f177ba8e2ae"
         },
         {
           "message": "[Feat] 원두·물 넣기 미니게임을 알아보기 쉽게 개선",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "df7b7d6",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/df7b7d691552bc7bc7f7937d003b01293f2d2e3c"
         },
         {
           "message": "[Fix] 우유 붓기에서 이미 든 커피를 우유와 구분해 표시",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "b9a187f",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/b9a187f7cfe7a680f97be9e42d82be2ba0d1e88b"
         }
@@ -400,11 +400,11 @@
       "status": "inactive",
       "weekly": [
         2,
-        1,
-        13,
+        2,
+        12,
         0,
-        4,
-        34,
+        14,
+        24,
         0
       ],
       "recent": [
@@ -448,7 +448,7 @@
       "repo": "yungyeong08/4team_project_02",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "11일 전",
+      "lastCommit": "12일 전",
       "status": "inactive",
       "weekly": [
         1,
@@ -462,13 +462,13 @@
       "recent": [
         {
           "message": "[Feat] 물고기 10마리 추가 완료",
-          "time": "11일 전",
+          "time": "12일 전",
           "sha": "9369dc2",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/9369dc23b10ce97dd1fd0967311832bf9a291e2f"
         },
         {
           "message": "[Feat] 물고기 10종 이미지 추가",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "d4f5d61",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/d4f5d61b0ceeaf64bee25e1be1ccb310513a2da8"
         },
@@ -480,13 +480,13 @@
         },
         {
           "message": "[Feat] 물고기 이미지 5종 추가",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "d111d48",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/d111d4865aca73466024dcceeec20e74b9a11814"
         },
         {
           "message": "[Feat] 물고기 이미지 추가",
-          "time": "40일 전",
+          "time": "41일 전",
           "sha": "4f7867d",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/4f7867d89c8870250af3eda9fa8d79e56f57c96c"
         }
@@ -507,8 +507,8 @@
         0,
         5,
         0,
-        3,
-        12,
+        6,
+        9,
         0
       ],
       "recent": [
@@ -584,13 +584,13 @@
         },
         {
           "message": "Merge branch 'main' of https://github.com/qkrgml59/2026_2_TeamProject",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "3168244",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/316824469c3115b90a8ca414c983def305566a23"
         },
         {
           "message": "[Fix] player 퍼즐 공격 안 되는 거 수정",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "c423e4d",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/c423e4d2e3c744a4431603ba091b70af3ab44ebe"
         }
@@ -607,8 +607,8 @@
       "lastCommit": "40일 전",
       "status": "inactive",
       "weekly": [
-        9,
-        20,
+        10,
+        19,
         0,
         0,
         0,
@@ -654,23 +654,23 @@
       "team": "jinjooyoung",
       "github": "jinjooyoung",
       "repo": "jinjooyoung/DUAL-DUEL",
-      "commits": 4,
-      "activeDays": 4,
-      "lastCommit": "오늘",
+      "commits": 3,
+      "activeDays": 3,
+      "lastCommit": "어제",
       "status": "active",
       "weekly": [
         0,
-        9,
-        11,
-        9,
+        10,
+        10,
+        10,
         15,
         52,
-        4
+        3
       ],
       "recent": [
         {
           "message": "[Chore] 전투씬 UI 재배치중...",
-          "time": "오늘",
+          "time": "어제",
           "sha": "a783fb3",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/a783fb3a30fa4af8bf6baa9f4dbae95441c6a68a"
         },
@@ -682,19 +682,19 @@
         },
         {
           "message": "[Chore] 웹빌드 테스트",
-          "time": "5일 전",
+          "time": "6일 전",
           "sha": "f3aa125",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/f3aa1252aa12c607cd9656e59c3053c8ccaf6d62"
         },
         {
           "message": "[Chore] 리소스 적용",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "89a4e5e",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/89a4e5e756cd669f0c3823f12685e96e378cf797"
         },
         {
           "message": "[Chore] 카드 리소스 추가",
-          "time": "7일 전",
+          "time": "8일 전",
           "sha": "f39557d",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/f39557d1681edab7cf5ade210fd4af95915bd161"
         }
@@ -782,7 +782,7 @@
         },
         {
           "message": "[Feat] 기초 유니티 세팅",
-          "time": "66일 전",
+          "time": "67일 전",
           "sha": "2837208",
           "url": "https://github.com/hawengtiger/2026_09_09_Team-1rock2bird-/commit/28372088587f8e48707cbe93ba9bd03e7d2f93dd"
         },
@@ -805,9 +805,9 @@
       "lastCommit": "8일 전",
       "status": "inactive",
       "weekly": [
-        1,
-        11,
-        12,
+        3,
+        15,
+        6,
         0,
         0,
         21,
@@ -857,7 +857,7 @@
       "lastCommit": "13일 전",
       "status": "inactive",
       "weekly": [
-        8,
+        5,
         15,
         1,
         8,
@@ -904,20 +904,38 @@
       "team": "chimchimjam377",
       "github": "chimchimjam377",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "commits": 22,
-      "activeDays": 8,
+      "commits": 24,
+      "activeDays": 7,
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
         0,
-        3,
-        9,
+        2,
+        7,
         4,
         6,
-        16,
-        22
+        17,
+        24
       ],
       "recent": [
+        {
+          "message": "[Feat] 순찰하는 적 및 플레이어 추적, 적들 별 성격",
+          "time": "오늘",
+          "sha": "d82d1f9",
+          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/d82d1f9a08ae24eea95caae8b80fe6facbf1780f"
+        },
+        {
+          "message": "적에게 문제 하나 있음",
+          "time": "오늘",
+          "sha": "cf46ba8",
+          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/cf46ba8e8a1673425ff073e335ba840767fc27cd"
+        },
+        {
+          "message": "적 매커니즘 완성 된것 같긴한데 아직 확인 안해봄",
+          "time": "오늘",
+          "sha": "b470fad",
+          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/b470fad1efedbd8cb1e23ed3107bc3a732378411"
+        },
         {
           "message": "적 공격함",
           "time": "오늘",
@@ -929,24 +947,6 @@
           "time": "오늘",
           "sha": "7e81e3d",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/7e81e3d41a3e0bff355e074d515e4b2a212f2efb"
-        },
-        {
-          "message": "플레이어 적 추적 코드",
-          "time": "오늘",
-          "sha": "3f7f070",
-          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/3f7f0708a15e650267b6c062ec56d52eafcf9aec"
-        },
-        {
-          "message": "Merge branch 'main' of https://github.com/chimchimjam377/TeamProject---Singularity-Thief",
-          "time": "오늘",
-          "sha": "6246c8e",
-          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/6246c8e5dbf87e5cfeae65fabf99792ec96887fe"
-        },
-        {
-          "message": "적 경로 이동",
-          "time": "오늘",
-          "sha": "11409cb",
-          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/11409cb6fa7c1ef362a47039a0dcdf192492c0ce"
         }
       ]
     },
@@ -996,7 +996,7 @@
         },
         {
           "message": "[Feat] 영웅 승진 시스템 구현",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "11bced8",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/11bced870436181ec259737f5967a18c6fe6961b"
         }
@@ -1010,21 +1010,21 @@
       "repo": "yuseongmok/Delivery-service",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "8일 전",
+      "lastCommit": "9일 전",
       "status": "inactive",
       "weekly": [
         6,
-        12,
-        3,
+        13,
+        2,
         6,
-        7,
         8,
+        7,
         0
       ],
       "recent": [
         {
           "message": "[FIX] 레이싱 대사 수정",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "35c36db",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/35c36dba28bcd8ea639121425b58bb38f4076ada"
         },
@@ -1048,7 +1048,7 @@
         },
         {
           "message": "[Feat] 강탈 미션부터 소매치기 미션 UI와 기능 제작중",
-          "time": "11일 전",
+          "time": "12일 전",
           "sha": "6606844",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/66068444dbdf50ecd62284d4c051b5ed1d12b073"
         }
