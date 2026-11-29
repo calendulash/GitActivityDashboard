@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 11. 29. 08:28",
+  "updatedAt": "2026. 11. 29. 13:05",
   "students": [
     {
       "name": "2학년 1팀",
@@ -122,7 +122,7 @@
         },
         {
           "message": "[Fix] 미션 위치 수정",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "1963540",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/19635406b6bf8c46628eb7c2ec9c1f869f68e1e2"
         }
@@ -142,8 +142,8 @@
         6,
         12,
         3,
-        4,
-        9,
+        6,
+        7,
         8,
         0
       ],
@@ -188,7 +188,7 @@
       "repo": "23jihwan/7_tim",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "9일 전",
+      "lastCommit": "10일 전",
       "status": "inactive",
       "weekly": [
         6,
@@ -202,7 +202,7 @@
       "recent": [
         {
           "message": "[Fix]카드 데이터 수정",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "e3bbe72",
           "url": "https://github.com/23jihwan/7_tim/commit/e3bbe72bcf6cda8737c7d295917b84c867b198fe"
         },
@@ -396,7 +396,7 @@
       "repo": "jeolje934-dot/GPA_6A_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "8일 전",
+      "lastCommit": "9일 전",
       "status": "inactive",
       "weekly": [
         2,
@@ -410,25 +410,25 @@
       "recent": [
         {
           "message": "[Chore] 빌드 시 모든 값 초기화 ( 유저 세팅)",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "3358cc0",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/3358cc0f6a39464513cd411a7f69318035fffe69"
         },
         {
           "message": "[Feat]  최초 실행시 데이터 초기화 기능 ( 빌드한 파일에서 )",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "7d5702d",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/7d5702dee1299b33b644ad9e477436b764469074"
         },
         {
           "message": "[Fix] 프로젝트 빌드 시 화면 설정",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "5d0abc1",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/5d0abc157afbd7b96a7497e29b63ea2b855e5549"
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         },
@@ -607,8 +607,8 @@
       "lastCommit": "40일 전",
       "status": "inactive",
       "weekly": [
-        8,
-        21,
+        9,
+        20,
         0,
         0,
         0,
@@ -904,20 +904,32 @@
       "team": "chimchimjam377",
       "github": "chimchimjam377",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "commits": 20,
-      "activeDays": 7,
+      "commits": 22,
+      "activeDays": 8,
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
         0,
-        4,
+        3,
         9,
         4,
         6,
         16,
-        20
+        22
       ],
       "recent": [
+        {
+          "message": "적 공격함",
+          "time": "오늘",
+          "sha": "c02689b",
+          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/c02689b20939e78e9d19bdad034485e8218ec1ef"
+        },
+        {
+          "message": "적 코드 수정 아직 완성 아님",
+          "time": "오늘",
+          "sha": "7e81e3d",
+          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/7e81e3d41a3e0bff355e074d515e4b2a212f2efb"
+        },
         {
           "message": "플레이어 적 추적 코드",
           "time": "오늘",
@@ -935,18 +947,6 @@
           "time": "오늘",
           "sha": "11409cb",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/11409cb6fa7c1ef362a47039a0dcdf192492c0ce"
-        },
-        {
-          "message": "적 테스트",
-          "time": "오늘",
-          "sha": "39562dc",
-          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/39562dc026ae7c6ef927a6343e80fa5446281e69"
-        },
-        {
-          "message": "[Feat] 공격 설명 추가",
-          "time": "어제",
-          "sha": "33238dc",
-          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/33238dcdcf9ce4d57a01a9077b2bf6ad901b3f86"
         }
       ]
     },
@@ -1016,8 +1016,8 @@
         6,
         12,
         3,
-        4,
-        9,
+        6,
+        7,
         8,
         0
       ],

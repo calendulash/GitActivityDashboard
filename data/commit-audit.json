@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 11. 29. 08:28",
+  "updatedAt": "2026. 11. 29. 13:05",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -37822,6 +37822,52 @@
       "projectName": "1학년 A반 1팀",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
       "branch": "main",
+      "sha": "c02689b20939e78e9d19bdad034485e8218ec1ef",
+      "message": "적 공격함",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/c02689b20939e78e9d19bdad034485e8218ec1ef",
+      "date": "2026-11-29T03:58:47Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 126,
+        "deletions": 54,
+        "meaningful_change": 180,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "7e81e3d41a3e0bff355e074d515e4b2a212f2efb",
+      "message": "적 코드 수정 아직 완성 아님",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/7e81e3d41a3e0bff355e074d515e4b2a212f2efb",
+      "date": "2026-11-29T03:21:26Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 14,
+        "additions": 758,
+        "deletions": 89,
+        "meaningful_change": 831,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
       "sha": "3f7f0708a15e650267b6c062ec56d52eafcf9aec",
       "message": "플레이어 적 추적 코드",
       "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/3f7f0708a15e650267b6c062ec56d52eafcf9aec",
@@ -40068,52 +40114,6 @@
         "deletions": 872,
         "meaningful_change": 83644,
         "meaningful_file_count": 9,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "1학년 A반 1팀",
-      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "branch": "main",
-      "sha": "e6b2eadd81b7477e20281d0ac58741a235e942a7",
-      "message": "플레이어 수정 및 적,배경,사운드 수정본 및 추가",
-      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/e6b2eadd81b7477e20281d0ac58741a235e942a7",
-      "date": "2026-10-23T10:21:28Z",
-      "expectedGithub": "chimchimjam377",
-      "actualGithub": "chimchimjam377",
-      "gitAuthorName": "chimchimjam377",
-      "gitAuthorEmail": "chimchimjam377@gmail.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 18,
-        "additions": 4593,
-        "deletions": 0,
-        "meaningful_change": 0,
-        "meaningful_file_count": 5,
-        "suspicious_score": 35,
-        "judgment": "확인필요"
-      }
-    },
-    {
-      "projectName": "1학년 A반 1팀",
-      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "branch": "main",
-      "sha": "ee66ebe5224b7eaba7aeb8b1444dbed43cb2d39c",
-      "message": "보스 히트박스 제작",
-      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/ee66ebe5224b7eaba7aeb8b1444dbed43cb2d39c",
-      "date": "2026-10-23T10:16:02Z",
-      "expectedGithub": "chimchimjam377",
-      "actualGithub": null,
-      "gitAuthorName": "buff-nuff",
-      "gitAuthorEmail": "xogkswjd@g.shingu.ac.kr",
-      "verification": "unlinked",
-      "analysis": {
-        "changed_files": 4,
-        "additions": 293,
-        "deletions": 23,
-        "meaningful_change": 314,
-        "meaningful_file_count": 3,
         "suspicious_score": 0,
         "judgment": "정상"
       }
