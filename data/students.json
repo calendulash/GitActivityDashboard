@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 11. 30. 06:17",
+  "updatedAt": "2026. 11. 30. 12:07",
   "students": [
     {
       "name": "2학년 1팀",
@@ -36,8 +36,8 @@
       "status": "inactive",
       "weekly": [
         6,
-        11,
-        5,
+        12,
+        4,
         0,
         0,
         6,
@@ -142,8 +142,8 @@
         6,
         13,
         2,
-        8,
-        7,
+        9,
+        6,
         6,
         0
       ],
@@ -186,23 +186,41 @@
       "team": "23jihwan",
       "github": "23jihwan",
       "repo": "23jihwan/7_tim",
-      "commits": 0,
-      "activeDays": 0,
-      "lastCommit": "10일 전",
-      "status": "inactive",
+      "commits": 3,
+      "activeDays": 1,
+      "lastCommit": "오늘",
+      "status": "active",
       "weekly": [
-        1,
-        14,
+        2,
+        13,
         8,
         1,
         2,
         1,
-        0
+        3
       ],
       "recent": [
         {
+          "message": "빌드파일 다시 올림",
+          "time": "오늘",
+          "sha": "a2a04de",
+          "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
+        },
+        {
+          "message": "빌드 파일 및 LFS 설정 추가",
+          "time": "오늘",
+          "sha": "b11beac",
+          "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
+        },
+        {
           "message": "[Fix]카드 데이터 수정",
-          "time": "10일 전",
+          "time": "오늘",
+          "sha": "fe71e0a",
+          "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a"
+        },
+        {
+          "message": "[Fix]카드 데이터 수정",
+          "time": "11일 전",
           "sha": "e3bbe72",
           "url": "https://github.com/23jihwan/7_tim/commit/e3bbe72bcf6cda8737c7d295917b84c867b198fe"
         },
@@ -211,24 +229,6 @@
           "time": "14일 전",
           "sha": "673ec54",
           "url": "https://github.com/23jihwan/7_tim/commit/673ec54b7be99872e5e8b6b60fc6b9e53caf0fca"
-        },
-        {
-          "message": "[Feat] 카드 레시피 상점에 추가 및 카드 초반 조합 변경",
-          "time": "19일 전",
-          "sha": "34162aa",
-          "url": "https://github.com/23jihwan/7_tim/commit/34162aabf32ca5e2c110292617e78fbb8695e937"
-        },
-        {
-          "message": "[Fix]조합 오류 수정",
-          "time": "21일 전",
-          "sha": "e4dbac9",
-          "url": "https://github.com/23jihwan/7_tim/commit/e4dbac96be9f1c0c3f58e4a4f46d5f9741bb7194"
-        },
-        {
-          "message": "[Fix]보스 체력 수정 및 빌드파일",
-          "time": "32일 전",
-          "sha": "7d2745d",
-          "url": "https://github.com/23jihwan/7_tim/commit/7d2745d8e9ff75b33a30e8906084bd2eb0aaeacc"
         }
       ]
     },
@@ -243,8 +243,8 @@
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        4,
-        6,
+        5,
+        5,
         3,
         0,
         7,
@@ -348,9 +348,9 @@
       "status": "inactive",
       "weekly": [
         0,
-        6,
+        7,
         13,
-        4,
+        3,
         17,
         41,
         0
@@ -396,7 +396,7 @@
       "repo": "jeolje934-dot/GPA_6A_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "9일 전",
+      "lastCommit": "10일 전",
       "status": "inactive",
       "weekly": [
         2,
@@ -410,31 +410,31 @@
       "recent": [
         {
           "message": "[Chore] 빌드 시 모든 값 초기화 ( 유저 세팅)",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "3358cc0",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/3358cc0f6a39464513cd411a7f69318035fffe69"
         },
         {
           "message": "[Feat]  최초 실행시 데이터 초기화 기능 ( 빌드한 파일에서 )",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "7d5702d",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/7d5702dee1299b33b644ad9e477436b764469074"
         },
         {
           "message": "[Fix] 프로젝트 빌드 시 화면 설정",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "5d0abc1",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/5d0abc157afbd7b96a7497e29b63ea2b855e5549"
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         },
         {
           "message": "[Fix] 좌우 이동 속도 변경 , 메인 사운드 값 다운",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "f43691e",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/f43691e31a7dd5758ffe221f8762d79057131476"
         }
@@ -654,20 +654,38 @@
       "team": "jinjooyoung",
       "github": "jinjooyoung",
       "repo": "jinjooyoung/DUAL-DUEL",
-      "commits": 4,
-      "activeDays": 4,
+      "commits": 7,
+      "activeDays": 5,
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
         0,
-        10,
-        12,
         7,
-        18,
-        49,
-        4
+        12,
+        13,
+        15,
+        46,
+        7
       ],
       "recent": [
+        {
+          "message": "[Chore] 웹빌드 0.7.0",
+          "time": "오늘",
+          "sha": "b079f72",
+          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/b079f727d0b4152602b2ded0776928ba0dee117d"
+        },
+        {
+          "message": "[Chore] 캐릭터 리소스 추가, 변경",
+          "time": "오늘",
+          "sha": "dba23ba",
+          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/dba23bafca43c5278029d9b808e27aaadf6222fb"
+        },
+        {
+          "message": "[Chore] 덱 좌우 위치, 플로팅 텍스트 위치 조정",
+          "time": "오늘",
+          "sha": "2728039",
+          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/2728039b72c89265bae8638bbc5375aac3aa4fd0"
+        },
         {
           "message": "[Chore] 배틀씬 UI 재배치 완료",
           "time": "오늘",
@@ -679,24 +697,6 @@
           "time": "어제",
           "sha": "a783fb3",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/a783fb3a30fa4af8bf6baa9f4dbae95441c6a68a"
-        },
-        {
-          "message": "[Chore] 배틀씬 UI 텍스트, 크기 변경",
-          "time": "2일 전",
-          "sha": "480f216",
-          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/480f2167d8f8339df516166c290f6f6ea104f029"
-        },
-        {
-          "message": "[Chore] 웹빌드 테스트",
-          "time": "6일 전",
-          "sha": "f3aa125",
-          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/f3aa1252aa12c607cd9656e59c3053c8ccaf6d62"
-        },
-        {
-          "message": "[Chore] 리소스 적용",
-          "time": "7일 전",
-          "sha": "89a4e5e",
-          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/89a4e5e756cd669f0c3823f12685e96e378cf797"
         }
       ]
     },
@@ -806,8 +806,8 @@
       "status": "inactive",
       "weekly": [
         3,
-        17,
-        4,
+        18,
+        3,
         0,
         0,
         21,
@@ -911,8 +911,8 @@
       "weekly": [
         0,
         2,
-        5,
-        4,
+        6,
+        3,
         6,
         17,
         24
@@ -962,8 +962,8 @@
       "status": "inactive",
       "weekly": [
         6,
-        11,
-        5,
+        12,
+        4,
         0,
         0,
         6,
@@ -1016,8 +1016,8 @@
         6,
         13,
         2,
-        8,
-        7,
+        9,
+        6,
         6,
         0
       ],

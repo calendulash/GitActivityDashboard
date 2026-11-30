@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 11. 30. 06:17",
+  "updatedAt": "2026. 11. 30. 12:07",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -9059,13 +9059,13 @@
       "gitAuthorEmail": "yousm112783@daum.net",
       "verification": "verified",
       "analysis": {
-        "changed_files": 300,
-        "additions": 102427,
-        "deletions": 36518,
-        "meaningful_change": 1568,
-        "meaningful_file_count": 125,
-        "suspicious_score": 0,
-        "judgment": "정상"
+        "changed_files": 0,
+        "additions": 0,
+        "deletions": 0,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
       }
     },
     {
@@ -9202,6 +9202,98 @@
         "deletions": 1555,
         "meaningful_change": 2497,
         "meaningful_file_count": 8,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "a2a04deb853a82eeedda9dc9327ee63f32477943",
+      "message": "빌드파일 다시 올림",
+      "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943",
+      "date": "2026-11-29T23:00:14Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "23jihwan",
+      "gitAuthorName": "23jihwan",
+      "gitAuthorEmail": "dbwlghks7410@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 29,
+        "additions": 28,
+        "deletions": 392,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "b11beac56ffa4be757f637ab6eda7ae43be76364",
+      "message": "빌드 파일 및 LFS 설정 추가",
+      "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364",
+      "date": "2026-11-29T22:34:20Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "23jihwan",
+      "gitAuthorName": "23jihwan",
+      "gitAuthorEmail": "dbwlghks7410@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 22,
+        "additions": 6,
+        "deletions": 2493,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "fe71e0a7cd533d7009b808c5da9020dbaed0f86a",
+      "message": "[Fix]카드 데이터 수정",
+      "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a",
+      "date": "2026-11-29T22:24:18Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "23jihwan",
+      "gitAuthorName": "23jihwan",
+      "gitAuthorEmail": "dbwlghks7410@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 9,
+        "deletions": 3,
+        "meaningful_change": 12,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "3cf405bd0043beafafbe3ed5eb5422a5a82de3d9",
+      "message": "[Feat] 2층 구현 완료",
+      "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9",
+      "date": "2026-11-29T21:37:44Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "omh1228",
+      "gitAuthorName": "omh1228",
+      "gitAuthorEmail": "pigoh041228@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 81,
+        "additions": 3702,
+        "deletions": 10,
+        "meaningful_change": 634,
+        "meaningful_file_count": 44,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -26759,6 +26851,75 @@
       "projectName": "2학년 3팀",
       "repo": "jinjooyoung/DUAL-DUEL",
       "branch": "main",
+      "sha": "b079f727d0b4152602b2ded0776928ba0dee117d",
+      "message": "[Chore] 웹빌드 0.7.0",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/b079f727d0b4152602b2ded0776928ba0dee117d",
+      "date": "2026-11-30T02:02:29Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 5,
+        "additions": 32,
+        "deletions": 1,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
+      }
+    },
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
+      "sha": "dba23bafca43c5278029d9b808e27aaadf6222fb",
+      "message": "[Chore] 캐릭터 리소스 추가, 변경",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/dba23bafca43c5278029d9b808e27aaadf6222fb",
+      "date": "2026-11-30T01:45:27Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 16,
+        "additions": 1141,
+        "deletions": 0,
+        "meaningful_change": 48,
+        "meaningful_file_count": 8,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
+      "sha": "2728039b72c89265bae8638bbc5375aac3aa4fd0",
+      "message": "[Chore] 덱 좌우 위치, 플로팅 텍스트 위치 조정",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/2728039b72c89265bae8638bbc5375aac3aa4fd0",
+      "date": "2026-11-30T01:32:01Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 2,
+        "additions": 6,
+        "deletions": 4,
+        "meaningful_change": 10,
+        "meaningful_file_count": 2,
+        "suspicious_score": 15,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
       "sha": "3c82770e47f62c4a0916b3f8dd405fda8e8a5997",
       "message": "[Chore] 배틀씬 UI 재배치 완료",
       "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/3c82770e47f62c4a0916b3f8dd405fda8e8a5997",
@@ -28982,75 +29143,6 @@
         "deletions": 0,
         "meaningful_change": 134,
         "meaningful_file_count": 6,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "2학년 3팀",
-      "repo": "jinjooyoung/DUAL-DUEL",
-      "branch": "main",
-      "sha": "854522aca532f8b61fc6e746291852063e1a8b1a",
-      "message": "[Chore] 전투씬 HP 슬라이더 리소스 적용, 기능 연결",
-      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/854522aca532f8b61fc6e746291852063e1a8b1a",
-      "date": "2026-10-20T12:53:51Z",
-      "expectedGithub": "jinjooyoung",
-      "actualGithub": "jinjooyoung",
-      "gitAuthorName": "jinjooyoung",
-      "gitAuthorEmail": "jjy26297449@gmail.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 13,
-        "additions": 2497,
-        "deletions": 290,
-        "meaningful_change": 2210,
-        "meaningful_file_count": 8,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "2학년 3팀",
-      "repo": "jinjooyoung/DUAL-DUEL",
-      "branch": "main",
-      "sha": "17349de126feafafa49021dab1c2e07dcc2e3e1f",
-      "message": "[Chore] 스테이지 씬 패널 리소스 적용",
-      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/17349de126feafafa49021dab1c2e07dcc2e3e1f",
-      "date": "2026-10-20T11:25:02Z",
-      "expectedGithub": "jinjooyoung",
-      "actualGithub": "jinjooyoung",
-      "gitAuthorName": "jinjooyoung",
-      "gitAuthorEmail": "jjy26297449@gmail.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 4,
-        "additions": 231,
-        "deletions": 257,
-        "meaningful_change": 486,
-        "meaningful_file_count": 3,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "2학년 3팀",
-      "repo": "jinjooyoung/DUAL-DUEL",
-      "branch": "main",
-      "sha": "84870d32a185a5c9df6f516ff01e3f1b4c645e54",
-      "message": "[Chore] SFX 임포트, 호출",
-      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/84870d32a185a5c9df6f516ff01e3f1b4c645e54",
-      "date": "2026-10-19T14:45:32Z",
-      "expectedGithub": "jinjooyoung",
-      "actualGithub": "jinjooyoung",
-      "gitAuthorName": "jinjooyoung",
-      "gitAuthorEmail": "jjy26297449@gmail.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 57,
-        "additions": 1016,
-        "deletions": 299,
-        "meaningful_change": 744,
-        "meaningful_file_count": 31,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -44617,13 +44709,13 @@
       "gitAuthorEmail": "yousm112783@daum.net",
       "verification": "verified",
       "analysis": {
-        "changed_files": 300,
-        "additions": 102427,
-        "deletions": 36518,
-        "meaningful_change": 1568,
-        "meaningful_file_count": 125,
-        "suspicious_score": 0,
-        "judgment": "정상"
+        "changed_files": 0,
+        "additions": 0,
+        "deletions": 0,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
       }
     },
     {
