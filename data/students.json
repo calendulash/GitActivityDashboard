@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 04. 19:18",
+  "updatedAt": "2026. 12. 05. 03:57",
   "students": [
     {
       "name": "2학년 1팀",
@@ -30,49 +30,49 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 5,
-      "activeDays": 1,
-      "lastCommit": "3일 전",
+      "commits": 6,
+      "activeDays": 2,
+      "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        4,
-        12,
+        6,
+        10,
         0,
         0,
         6,
         0,
-        5
+        6
       ],
       "recent": [
         {
+          "message": "[Pro Upd] VSCode 기본 솔루션을 slnx로 변경",
+          "time": "오늘",
+          "sha": "4312e1a",
+          "url": "https://github.com/Taehyeon88/Graduation-project/commit/4312e1ac83de4b5dbacc585b11bb041ad6aa640a"
+        },
+        {
           "message": "[Docs] 기획서·GA 카탈로그 갱신",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "486cee8",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/486cee8f5b80a182ee7026d992ee496437117cf1"
         },
         {
           "message": "[Feat] 스테이지 3~5 콘텐츠 추가",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "e9a0f67",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/e9a0f6716ea7d946eed4c79eac4c7d4ce2363cc4"
         },
         {
           "message": "[Feat] 특성 효과 추가",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "35c2515",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/35c2515f8e72109bc14e186e14234292d784d5b9"
         },
         {
           "message": "[Feat] 병력 소진 패배 판정",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "e10b7d8",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/e10b7d86d78359c58a283ac5238541d053a77ce4"
-        },
-        {
-          "message": "[Feat] 세이브 시스템 구현",
-          "time": "3일 전",
-          "sha": "1a9177f",
-          "url": "https://github.com/Taehyeon88/Graduation-project/commit/1a9177f8c373e94bb5f116038d877112bc047a8d"
         }
       ]
     },
@@ -82,18 +82,18 @@
       "team": "ahyun04",
       "github": "ahyun04",
       "repo": "ahyun04/26TeamProject_2",
-      "commits": 2,
-      "activeDays": 2,
+      "commits": 1,
+      "activeDays": 1,
       "lastCommit": "4일 전",
       "status": "watch",
       "weekly": [
         0,
         2,
-        1,
-        3,
         2,
-        1,
-        2
+        2,
+        2,
+        2,
+        1
       ],
       "recent": [
         {
@@ -104,19 +104,19 @@
         },
         {
           "message": "[Fix] 라이트, 에셋 수정",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "7f8b6fa",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/7f8b6faa0991a8a9f1bf24a22c1184d4b9a3ca70"
         },
         {
           "message": "[Update] Unity 6 버전 업그레이드",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "b4faa2b",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4faa2b39ca7ff46d1af1410cd614c557475fe80"
         },
         {
           "message": "[Fix]UI 수정",
-          "time": "14일 전",
+          "time": "15일 전",
           "sha": "b4cc6a3",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4cc6a3a60754c355616c658a13fc6a4652ccdcb"
         },
@@ -136,39 +136,39 @@
       "repo": "yuseongmok/Delivery-service",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "13일 전",
+      "lastCommit": "14일 전",
       "status": "inactive",
       "weekly": [
-        9,
-        6,
         3,
+        5,
+        4,
         9,
         8,
-        1,
+        0,
         0
       ],
       "recent": [
         {
           "message": "[FIX] 레이싱 대사 수정",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "35c36db",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/35c36dba28bcd8ea639121425b58bb38f4076ada"
         },
         {
           "message": "[Feat] 감옥챕터 시네마틱 추가 & 핸드폰 화면 오류 수정",
-          "time": "14일 전",
+          "time": "15일 전",
           "sha": "0d9b66b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/0d9b66b1969cfef7d82a8e8f3f1ce6966516b4ee"
         },
         {
           "message": "[Feat] 감옥챕터 완성",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "61e10c2",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/61e10c282e7127384b0274800f219c8f42a74614"
         },
         {
           "message": "[Feat] 강탈 미션부터 소매치기 미션 완성 피날레 만드는중",
-          "time": "16일 전",
+          "time": "17일 전",
           "sha": "7682179",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/768217922848b847c0623891a8444804021c9596"
         },
@@ -226,7 +226,7 @@
         },
         {
           "message": "[Fix]스크립트 오류 수정",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "673ec54",
           "url": "https://github.com/23jihwan/7_tim/commit/673ec54b7be99872e5e8b6b60fc6b9e53caf0fca"
         }
@@ -324,13 +324,13 @@
         },
         {
           "message": "Merge branch 'main' of https://github.com/Sine-aw/nohesitate",
-          "time": "오늘",
+          "time": "어제",
           "sha": "9440377",
           "url": "https://github.com/Sine-aw/nohesitate/commit/94403778d21a99c0d21536774bc2c16aed3ac74c"
         },
         {
           "message": "3",
-          "time": "오늘",
+          "time": "어제",
           "sha": "ef6ea7b",
           "url": "https://github.com/Sine-aw/nohesitate/commit/ef6ea7b0507f6a9ebb4d77b5270c74c67a99f440"
         }
@@ -396,10 +396,10 @@
       "repo": "jeolje934-dot/GPA_6A_TeamProject",
       "commits": 1,
       "activeDays": 1,
-      "lastCommit": "2일 전",
+      "lastCommit": "3일 전",
       "status": "active",
       "weekly": [
-        2,
+        1,
         13,
         0,
         0,
@@ -410,7 +410,7 @@
       "recent": [
         {
           "message": "[Feat] 맵 투명 방벽 생성, 전체적인 스크립트 오류는 없음",
-          "time": "2일 전",
+          "time": "3일 전",
           "sha": "517a376",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/517a376e94783c7b3e961bec20565ae27bba4fab"
         },
@@ -451,8 +451,8 @@
       "lastCommit": "3일 전",
       "status": "active",
       "weekly": [
-        2,
-        1,
+        3,
+        0,
         0,
         1,
         1,
@@ -480,13 +480,13 @@
         },
         {
           "message": "[Feat] 아이콘 이미지 추가",
-          "time": "41일 전",
+          "time": "42일 전",
           "sha": "61bcef9",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/61bcef9238dd6da792874ae80b2fd7769959acca"
         },
         {
           "message": "[Feat] 물고기 이미지 5종 추가",
-          "time": "44일 전",
+          "time": "45일 전",
           "sha": "d111d48",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/d111d4865aca73466024dcceeec20e74b9a11814"
         }
@@ -500,7 +500,7 @@
       "repo": "jeonghyerin002/2026_2TeamProject",
       "commits": 2,
       "activeDays": 1,
-      "lastCommit": "어제",
+      "lastCommit": "2일 전",
       "status": "active",
       "weekly": [
         0,
@@ -514,31 +514,31 @@
       "recent": [
         {
           "message": "[Feat] 풀숲 애니메이션",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "82e3b3d",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/82e3b3dc61bec5d8f51dafb5e6798e7e66a80a4a"
         },
         {
           "message": "[Feat] 건물 내부 씬 추가",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "f1f43c7",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/f1f43c734f07a349989933f606b6a807cda56aee"
         },
         {
           "message": "[Feat] 무룡산 수정",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "fab0039",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/fab0039e0c07e80ebda8ca822624baf89fe70964"
         },
         {
           "message": "[Feat] 동굴 입구 표시",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "6e025d1",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/6e025d16abd7ac00559a04de56804c7d0568ea1f"
         },
         {
           "message": "[Feat]맵 리소스 배치 및 충돌 콜라이더 생성",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "19b56c7",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/19b56c70e28cf9ec58b37f4ebd7a4aacf3a77e64"
         }
@@ -572,13 +572,13 @@
         },
         {
           "message": "[Feat] 맵 타일맵 적용 완료",
-          "time": "38일 전",
+          "time": "39일 전",
           "sha": "c3b9768",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/c3b9768ba9ea2adf183e501e6181bc097f01c2d3"
         },
         {
           "message": "[Assets] 타일맵 에셋 추가 및 팔레트 등록",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "e565616",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/e565616a44b8a42cd5d678c99eb68104688ea684"
         },
@@ -602,18 +602,18 @@
       "team": "JungYS24",
       "github": "JungYS24",
       "repo": "JungYS24/Tricky-Yacht",
-      "commits": 7,
-      "activeDays": 3,
+      "commits": 5,
+      "activeDays": 2,
       "lastCommit": "4일 전",
       "status": "watch",
       "weekly": [
-        25,
+        26,
         6,
-        4,
+        3,
         1,
         1,
-        5,
-        7
+        7,
+        5
       ],
       "recent": [
         {
@@ -624,19 +624,19 @@
         },
         {
           "message": "[Feat] NPC 대화 목소리·폭탄 폭발 효과음 추가 및 마룡의 심장 아이콘 연결 (#123)",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "a667353",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/a6673530ee97eb44c46a4337f4f617d9872d32ad"
         },
         {
           "message": "[Feat] 개발자 키(madhatter) 보스전 입장 모드 (#121)",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "d64e767",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/d64e76726244878b0653b70f25d9c6ba4ff09587"
         },
         {
           "message": "[Feat] HUD 아이콘 6종 리뉴얼 (하트, 코인, 덱, 도감, 설정, 페퍼민트) (#120)",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "0ca29dd",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/0ca29dd9158fa5588e027d121e7a756ed2a8fd40"
         },
@@ -654,18 +654,18 @@
       "team": "jinjooyoung",
       "github": "jinjooyoung",
       "repo": "jinjooyoung/DUAL-DUEL",
-      "commits": 7,
-      "activeDays": 4,
+      "commits": 6,
+      "activeDays": 3,
       "lastCommit": "4일 전",
       "status": "watch",
       "weekly": [
         3,
-        7,
-        13,
+        11,
+        9,
         16,
-        47,
-        7,
-        7
+        51,
+        4,
+        6
       ],
       "recent": [
         {
@@ -694,7 +694,7 @@
         },
         {
           "message": "[Chore] 배틀씬 UI 재배치 완료",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "3c82770",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/3c82770e47f62c4a0916b3f8dd405fda8e8a5997"
         }
@@ -750,7 +750,7 @@
       "repo": "hawengtiger/2026_09_09_Team-1rock2bird-",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "35일 전",
+      "lastCommit": "36일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -764,31 +764,31 @@
       "recent": [
         {
           "message": "Merge branch 'feature'",
-          "time": "35일 전",
+          "time": "36일 전",
           "sha": "1fe7319",
           "url": "https://github.com/hawengtiger/2026_09_09_Team-1rock2bird-/commit/1fe7319e6611a678076dfc683edcb622f478fa28"
         },
         {
           "message": "[Feat] Demo 2.0",
-          "time": "35일 전",
+          "time": "36일 전",
           "sha": "7118a54",
           "url": "https://github.com/hawengtiger/2026_09_09_Team-1rock2bird-/commit/7118a54e25b82af21bb61cd573fb6c970d528a62"
         },
         {
           "message": "[Feat] Demo",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "4ecc2a4",
           "url": "https://github.com/hawengtiger/2026_09_09_Team-1rock2bird-/commit/4ecc2a4b85333a40696f47c8fec50ee6eb913a25"
         },
         {
           "message": "[Feat] 기초 유니티 세팅",
-          "time": "71일 전",
+          "time": "72일 전",
           "sha": "2837208",
           "url": "https://github.com/hawengtiger/2026_09_09_Team-1rock2bird-/commit/28372088587f8e48707cbe93ba9bd03e7d2f93dd"
         },
         {
           "message": "Update README.md",
-          "time": "78일 전",
+          "time": "79일 전",
           "sha": "c24111e",
           "url": "https://github.com/hawengtiger/2026_09_09_Team-1rock2bird-/commit/c24111e35fc3a14a37627d46a46edbf2c16df3af"
         }
@@ -800,49 +800,49 @@
       "team": "surren01522-tech",
       "github": "sw4860",
       "repo": "surren01522-tech/2026_02_GameProject_Eurydice",
-      "commits": 1,
-      "activeDays": 1,
-      "lastCommit": "2일 전",
+      "commits": 3,
+      "activeDays": 2,
+      "lastCommit": "오늘",
       "status": "active",
       "weekly": [
         8,
         15,
         0,
         0,
-        16,
-        5,
-        1
+        21,
+        0,
+        3
       ],
       "recent": [
         {
+          "message": "[Feat] UI 요소 한국어 변경, 빌드 설정 변경, 그래픽 변경 확인창",
+          "time": "오늘",
+          "sha": "a1eb44f",
+          "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/a1eb44fc50488ea9ff67d648cc201f3a80e7ce87"
+        },
+        {
+          "message": "[Feat] UI 에셋 및 적용",
+          "time": "오늘",
+          "sha": "d98bd81",
+          "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/d98bd816de054f43d687302f77efbebef39f5352"
+        },
+        {
           "message": "[Refactor] 애니메이션 핸들러-플레이어 컨트롤러 연결, ch1 player object off",
-          "time": "2일 전",
+          "time": "3일 전",
           "sha": "18ea25e",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/18ea25ea7b09f6384e74a06484ff69251e563a87"
         },
         {
           "message": "[Chore] Ch.0/Ch.1 씬·미니맵·퍼즐 배치",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "d1c7c2b",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/d1c7c2b51bcec2d0c68a3921ea2ba311b57e64c1"
         },
         {
           "message": "[Feat] 데모 엔딩 씬 추가",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "608bbac",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/608bbac5a1ab06137382386b781731980fbd6d5a"
-        },
-        {
-          "message": "[Fix] 퍼즐 링크·상호작용 감지·월드 텍스트 페이드 및 렌더 수정",
-          "time": "13일 전",
-          "sha": "8c5cc16",
-          "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/8c5cc16c7cdfbf241b19f881db5984043d362436"
-        },
-        {
-          "message": "[Feat] 포탈 다중 조건 및 씬 전환 지원",
-          "time": "13일 전",
-          "sha": "b8ffa6f",
-          "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/b8ffa6f6af53e3612462014a8322d3eb50827cd6"
         }
       ]
     },
@@ -854,7 +854,7 @@
       "repo": "hoshinouhee123/gacha-game-teamplay",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "18일 전",
+      "lastCommit": "19일 전",
       "status": "inactive",
       "weekly": [
         15,
@@ -868,31 +868,31 @@
       "recent": [
         {
           "message": "[Feat] ui 작업, 블러 효과 추가",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "8f53673",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/8f536730ec4619fb1799d24a7cdf217619e4fcaa"
         },
         {
           "message": "[Feat] 가챠를 통한 캐릭터 획득 및 편성 연동 기능 추가",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "8c2df14",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/8c2df148d4c9f488418bd213e805f0029555984d"
         },
         {
           "message": "[Feat] BGM, 배경 이미지 수정",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "0ce637a",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/0ce637a6ee860afaa3816ac2da909d72e8842ad9"
         },
         {
           "message": "[Feat] 편성 씬 및 편성 기능 추가",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "8c8ca3e",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/8c8ca3eead2d18aefc07bb52de9ca1534b8354af"
         },
         {
           "message": "씬 파일 수정",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "d3ab57d",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/d3ab57d14dda05dafd41ac3bcf78421356b3e4ac"
         }
@@ -904,20 +904,26 @@
       "team": "chimchimjam377",
       "github": "chimchimjam377",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "commits": 21,
-      "activeDays": 6,
-      "lastCommit": "어제",
+      "commits": 22,
+      "activeDays": 7,
+      "lastCommit": "오늘",
       "status": "active",
       "weekly": [
         0,
         0,
-        1,
+        0,
         8,
         15,
         17,
-        21
+        22
       ],
       "recent": [
+        {
+          "message": "세이브 매니저 만듬 이제 차차 수정해 나갈 예정",
+          "time": "오늘",
+          "sha": "c0dbe22",
+          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/c0dbe2217d5f7924116f3ab1274acf15b321a256"
+        },
         {
           "message": "이제 보스 만들고 하면 원사이클은 될 듯",
           "time": "어제",
@@ -941,12 +947,6 @@
           "time": "2일 전",
           "sha": "daba22d",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/daba22d0b285014030b438ea9bebafe25de99810"
-        },
-        {
-          "message": "UI 배치 완 작동 하는지 안하는지 몰루",
-          "time": "2일 전",
-          "sha": "1e83afa",
-          "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/1e83afa656efeb624a85a574d733876a30e68d83"
         }
       ]
     },
@@ -956,49 +956,49 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 5,
-      "activeDays": 1,
-      "lastCommit": "3일 전",
+      "commits": 6,
+      "activeDays": 2,
+      "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        4,
-        12,
+        6,
+        10,
         0,
         0,
         6,
         0,
-        5
+        6
       ],
       "recent": [
         {
+          "message": "[Pro Upd] VSCode 기본 솔루션을 slnx로 변경",
+          "time": "오늘",
+          "sha": "4312e1a",
+          "url": "https://github.com/Taehyeon88/Graduation-project/commit/4312e1ac83de4b5dbacc585b11bb041ad6aa640a"
+        },
+        {
           "message": "[Docs] 기획서·GA 카탈로그 갱신",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "486cee8",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/486cee8f5b80a182ee7026d992ee496437117cf1"
         },
         {
           "message": "[Feat] 스테이지 3~5 콘텐츠 추가",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "e9a0f67",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/e9a0f6716ea7d946eed4c79eac4c7d4ce2363cc4"
         },
         {
           "message": "[Feat] 특성 효과 추가",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "35c2515",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/35c2515f8e72109bc14e186e14234292d784d5b9"
         },
         {
           "message": "[Feat] 병력 소진 패배 판정",
-          "time": "3일 전",
+          "time": "4일 전",
           "sha": "e10b7d8",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/e10b7d86d78359c58a283ac5238541d053a77ce4"
-        },
-        {
-          "message": "[Feat] 세이브 시스템 구현",
-          "time": "3일 전",
-          "sha": "1a9177f",
-          "url": "https://github.com/Taehyeon88/Graduation-project/commit/1a9177f8c373e94bb5f116038d877112bc047a8d"
         }
       ]
     },
@@ -1010,39 +1010,39 @@
       "repo": "yuseongmok/Delivery-service",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "13일 전",
+      "lastCommit": "14일 전",
       "status": "inactive",
       "weekly": [
-        9,
-        6,
         3,
+        5,
+        4,
         9,
         8,
-        1,
+        0,
         0
       ],
       "recent": [
         {
           "message": "[FIX] 레이싱 대사 수정",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "35c36db",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/35c36dba28bcd8ea639121425b58bb38f4076ada"
         },
         {
           "message": "[Feat] 감옥챕터 시네마틱 추가 & 핸드폰 화면 오류 수정",
-          "time": "14일 전",
+          "time": "15일 전",
           "sha": "0d9b66b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/0d9b66b1969cfef7d82a8e8f3f1ce6966516b4ee"
         },
         {
           "message": "[Feat] 감옥챕터 완성",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "61e10c2",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/61e10c282e7127384b0274800f219c8f42a74614"
         },
         {
           "message": "[Feat] 강탈 미션부터 소매치기 미션 완성 피날레 만드는중",
-          "time": "16일 전",
+          "time": "17일 전",
           "sha": "7682179",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/768217922848b847c0623891a8444804021c9596"
         },
