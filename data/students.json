@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 05. 03:57",
+  "updatedAt": "2026. 12. 05. 10:47",
   "students": [
     {
       "name": "2학년 1팀",
@@ -32,7 +32,7 @@
       "repo": "Taehyeon88/Graduation-project",
       "commits": 6,
       "activeDays": 2,
-      "lastCommit": "오늘",
+      "lastCommit": "어제",
       "status": "active",
       "weekly": [
         6,
@@ -46,7 +46,7 @@
       "recent": [
         {
           "message": "[Pro Upd] VSCode 기본 솔루션을 slnx로 변경",
-          "time": "오늘",
+          "time": "어제",
           "sha": "4312e1a",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/4312e1ac83de4b5dbacc585b11bb041ad6aa640a"
         },
@@ -139,8 +139,8 @@
       "lastCommit": "14일 전",
       "status": "inactive",
       "weekly": [
-        3,
-        5,
+        4,
+        4,
         4,
         9,
         8,
@@ -188,11 +188,11 @@
       "repo": "23jihwan/7_tim",
       "commits": 3,
       "activeDays": 1,
-      "lastCommit": "4일 전",
+      "lastCommit": "5일 전",
       "status": "watch",
       "weekly": [
-        6,
-        16,
+        7,
+        15,
         0,
         2,
         2,
@@ -202,19 +202,19 @@
       "recent": [
         {
           "message": "빌드파일 다시 올림",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         },
         {
           "message": "[Fix]카드 데이터 수정",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "fe71e0a",
           "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a"
         },
@@ -434,7 +434,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "14일 전",
+          "time": "15일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -552,7 +552,7 @@
       "repo": "qkrgml59/2026_2_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "38일 전",
+      "lastCommit": "39일 전",
       "status": "inactive",
       "weekly": [
         6,
@@ -566,7 +566,7 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "38일 전",
+          "time": "39일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
@@ -682,13 +682,13 @@
         },
         {
           "message": "[Chore] 캐릭터 리소스 추가, 변경",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "dba23ba",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/dba23bafca43c5278029d9b808e27aaadf6222fb"
         },
         {
           "message": "[Chore] 덱 좌우 위치, 플로팅 텍스트 위치 조정",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "2728039",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/2728039b72c89265bae8638bbc5375aac3aa4fd0"
         },
@@ -912,7 +912,7 @@
         0,
         0,
         0,
-        8,
+        7,
         15,
         17,
         22
@@ -958,7 +958,7 @@
       "repo": "Taehyeon88/Graduation-project",
       "commits": 6,
       "activeDays": 2,
-      "lastCommit": "오늘",
+      "lastCommit": "어제",
       "status": "active",
       "weekly": [
         6,
@@ -972,7 +972,7 @@
       "recent": [
         {
           "message": "[Pro Upd] VSCode 기본 솔루션을 slnx로 변경",
-          "time": "오늘",
+          "time": "어제",
           "sha": "4312e1a",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/4312e1ac83de4b5dbacc585b11bb041ad6aa640a"
         },
@@ -1013,8 +1013,8 @@
       "lastCommit": "14일 전",
       "status": "inactive",
       "weekly": [
-        3,
-        5,
+        4,
+        4,
         4,
         9,
         8,
