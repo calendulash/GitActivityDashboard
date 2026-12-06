@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 07. 02:04",
+  "updatedAt": "2026. 12. 07. 08:24",
   "students": [
     {
       "name": "2학년 1팀",
@@ -30,8 +30,8 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 13,
-      "activeDays": 3,
+      "commits": 14,
+      "activeDays": 4,
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
@@ -41,12 +41,18 @@
         0,
         6,
         0,
-        13
+        14
       ],
       "recent": [
         {
-          "message": "[Feat] 공용 트리 보류 노드 12개 효과 구현",
+          "message": "[Feat] 적 AI(자리 비우기·깃발 막기·웨이브 생성)와 웨이브 시점 통일, 병력 소진 패배 문구",
           "time": "오늘",
+          "sha": "762addc",
+          "url": "https://github.com/Taehyeon88/Graduation-project/commit/762addcd4070312419103d5a18c0461d4a244aa6"
+        },
+        {
+          "message": "[Feat] 공용 트리 보류 노드 12개 효과 구현",
+          "time": "어제",
           "sha": "a366617",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/a3666177e24f65279e79259892a45e1f06352de8"
         },
@@ -67,12 +73,6 @@
           "time": "어제",
           "sha": "78e3009",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/78e300941441ae362f7e9c7cbbe12f8435c9c454"
-        },
-        {
-          "message": "[Feat] 공용 트리 교체: 4가지 + 유물, 노드 50개·별 60",
-          "time": "어제",
-          "sha": "8bf48ea",
-          "url": "https://github.com/Taehyeon88/Graduation-project/commit/8bf48ea50fec09e0450157820f6ee80bd78d8924"
         }
       ]
     },
@@ -110,13 +110,13 @@
         },
         {
           "message": "[Update] Unity 6 버전 업그레이드",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "b4faa2b",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4faa2b39ca7ff46d1af1410cd614c557475fe80"
         },
         {
           "message": "[Fix]UI 수정",
-          "time": "16일 전",
+          "time": "17일 전",
           "sha": "b4cc6a3",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4cc6a3a60754c355616c658a13fc6a4652ccdcb"
         },
@@ -140,9 +140,9 @@
       "status": "active",
       "weekly": [
         0,
-        2,
-        6,
-        9,
+        0,
+        7,
+        7,
         6,
         0,
         2
@@ -186,9 +186,9 @@
       "team": "23jihwan",
       "github": "23jihwan",
       "repo": "23jihwan/7_tim",
-      "commits": 3,
-      "activeDays": 1,
-      "lastCommit": "6일 전",
+      "commits": 0,
+      "activeDays": 0,
+      "lastCommit": "7일 전",
       "status": "watch",
       "weekly": [
         14,
@@ -196,25 +196,25 @@
         1,
         2,
         1,
-        0,
-        3
+        3,
+        0
       ],
       "recent": [
         {
           "message": "빌드파일 다시 올림",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         },
         {
           "message": "[Fix]카드 데이터 수정",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "fe71e0a",
           "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a"
         },
@@ -506,8 +506,8 @@
         0,
         0,
         0,
-        6,
         9,
+        6,
         0,
         3
       ],
@@ -552,11 +552,11 @@
       "repo": "qkrgml59/2026_2_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "40일 전",
+      "lastCommit": "41일 전",
       "status": "inactive",
       "weekly": [
-        6,
         3,
+        2,
         0,
         0,
         0,
@@ -566,7 +566,7 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "40일 전",
+          "time": "41일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
@@ -578,7 +578,7 @@
         },
         {
           "message": "[Assets] 타일맵 에셋 추가 및 팔레트 등록",
-          "time": "41일 전",
+          "time": "42일 전",
           "sha": "e565616",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/e565616a44b8a42cd5d678c99eb68104688ea684"
         },
@@ -602,8 +602,8 @@
       "team": "JungYS24",
       "github": "JungYS24",
       "repo": "JungYS24/Tricky-Yacht",
-      "commits": 2,
-      "activeDays": 2,
+      "commits": 1,
+      "activeDays": 1,
       "lastCommit": "6일 전",
       "status": "watch",
       "weekly": [
@@ -612,8 +612,8 @@
         3,
         1,
         2,
-        9,
-        2
+        10,
+        1
       ],
       "recent": [
         {
@@ -624,7 +624,7 @@
         },
         {
           "message": "[Feat] NPC 대화 목소리·폭탄 폭발 효과음 추가 및 마룡의 심장 아이콘 연결 (#123)",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "a667353",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/a6673530ee97eb44c46a4337f4f617d9872d32ad"
         },
@@ -805,8 +805,8 @@
       "lastCommit": "2일 전",
       "status": "active",
       "weekly": [
-        15,
-        6,
+        17,
+        4,
         0,
         0,
         21,
@@ -956,8 +956,8 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 13,
-      "activeDays": 3,
+      "commits": 14,
+      "activeDays": 4,
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
@@ -967,12 +967,18 @@
         0,
         6,
         0,
-        13
+        14
       ],
       "recent": [
         {
-          "message": "[Feat] 공용 트리 보류 노드 12개 효과 구현",
+          "message": "[Feat] 적 AI(자리 비우기·깃발 막기·웨이브 생성)와 웨이브 시점 통일, 병력 소진 패배 문구",
           "time": "오늘",
+          "sha": "762addc",
+          "url": "https://github.com/Taehyeon88/Graduation-project/commit/762addcd4070312419103d5a18c0461d4a244aa6"
+        },
+        {
+          "message": "[Feat] 공용 트리 보류 노드 12개 효과 구현",
+          "time": "어제",
           "sha": "a366617",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/a3666177e24f65279e79259892a45e1f06352de8"
         },
@@ -993,12 +999,6 @@
           "time": "어제",
           "sha": "78e3009",
           "url": "https://github.com/Taehyeon88/Graduation-project/commit/78e300941441ae362f7e9c7cbbe12f8435c9c454"
-        },
-        {
-          "message": "[Feat] 공용 트리 교체: 4가지 + 유물, 노드 50개·별 60",
-          "time": "어제",
-          "sha": "8bf48ea",
-          "url": "https://github.com/Taehyeon88/Graduation-project/commit/8bf48ea50fec09e0450157820f6ee80bd78d8924"
         }
       ]
     },
@@ -1014,9 +1014,9 @@
       "status": "active",
       "weekly": [
         0,
-        2,
-        6,
-        9,
+        0,
+        7,
+        7,
         6,
         0,
         2
