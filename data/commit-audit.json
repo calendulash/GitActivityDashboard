@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 12. 06. 03:43",
+  "updatedAt": "2026. 12. 06. 09:39",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -6910,6 +6910,52 @@
       "projectName": "3학년 4팀",
       "repo": "yuseongmok/Delivery-service",
       "branch": "main",
+      "sha": "c9bbd44455359327331ff268a6f10dbfd05a7e26",
+      "message": "[Feat] 4챕터 맵 나브메시 추가",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/c9bbd44455359327331ff268a6f10dbfd05a7e26",
+      "date": "2026-12-05T23:07:17Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "Woong1016",
+      "gitAuthorName": "Woong1016",
+      "gitAuthorEmail": "yol7122@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 2400,
+        "deletions": 410,
+        "meaningful_change": 2794,
+        "meaningful_file_count": 5,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "dfa335b92aa0dabef72618b4cbca54cf652f62ab",
+      "message": "[Feat] 챕터3 납치 탈출 후 철창 추가",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/dfa335b92aa0dabef72618b4cbca54cf652f62ab",
+      "date": "2026-12-05T19:05:28Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "shingumingi",
+      "gitAuthorName": "shingumingi",
+      "gitAuthorEmail": "pettid0314@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 227341,
+        "deletions": 305,
+        "meaningful_change": 227646,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
       "sha": "823dae5dbfefbb69aa3e44ccaeb9d8b6afbbf9c4",
       "message": "[Feat] 챕터 3 피날레 탈출 구현 4차",
       "url": "https://github.com/yuseongmok/Delivery-service/commit/823dae5dbfefbb69aa3e44ccaeb9d8b6afbbf9c4",
@@ -9156,52 +9202,6 @@
         "deletions": 7773,
         "meaningful_change": 53312,
         "meaningful_file_count": 58,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "3학년 4팀",
-      "repo": "yuseongmok/Delivery-service",
-      "branch": "main",
-      "sha": "d2ad172c46578e2e3082f24ee026b7574d976171",
-      "message": "[Fix] 핸드폰UI 고침 각종 버그 해결",
-      "url": "https://github.com/yuseongmok/Delivery-service/commit/d2ad172c46578e2e3082f24ee026b7574d976171",
-      "date": "2026-10-24T01:22:12Z",
-      "expectedGithub": "yuseongmok",
-      "actualGithub": "yuseongmok",
-      "gitAuthorName": "yuseongmok",
-      "gitAuthorEmail": "yousm112783@daum.net",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 62,
-        "additions": 60657,
-        "deletions": 11144,
-        "meaningful_change": 71721,
-        "meaningful_file_count": 46,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "3학년 4팀",
-      "repo": "yuseongmok/Delivery-service",
-      "branch": "main",
-      "sha": "76cce59ee5d92ca822b03299cd14fa506caf7d61",
-      "message": "[Feat] 마감 후 미션 제작, 피날레(마지막 배달)",
-      "url": "https://github.com/yuseongmok/Delivery-service/commit/76cce59ee5d92ca822b03299cd14fa506caf7d61",
-      "date": "2026-10-23T15:09:30Z",
-      "expectedGithub": "yuseongmok",
-      "actualGithub": "yuseongmok",
-      "gitAuthorName": "yuseongmok",
-      "gitAuthorEmail": "yousm112783@daum.net",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 234,
-        "additions": 94824,
-        "deletions": 11410,
-        "meaningful_change": 105587,
-        "meaningful_file_count": 136,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -43204,6 +43204,52 @@
       "projectName": "3학년 4팀",
       "repo": "yuseongmok/Delivery-service",
       "branch": "main",
+      "sha": "c9bbd44455359327331ff268a6f10dbfd05a7e26",
+      "message": "[Feat] 4챕터 맵 나브메시 추가",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/c9bbd44455359327331ff268a6f10dbfd05a7e26",
+      "date": "2026-12-05T23:07:17Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "Woong1016",
+      "gitAuthorName": "Woong1016",
+      "gitAuthorEmail": "yol7122@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 2400,
+        "deletions": 410,
+        "meaningful_change": 2794,
+        "meaningful_file_count": 5,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "dfa335b92aa0dabef72618b4cbca54cf652f62ab",
+      "message": "[Feat] 챕터3 납치 탈출 후 철창 추가",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/dfa335b92aa0dabef72618b4cbca54cf652f62ab",
+      "date": "2026-12-05T19:05:28Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "shingumingi",
+      "gitAuthorName": "shingumingi",
+      "gitAuthorEmail": "pettid0314@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 227341,
+        "deletions": 305,
+        "meaningful_change": 227646,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
       "sha": "823dae5dbfefbb69aa3e44ccaeb9d8b6afbbf9c4",
       "message": "[Feat] 챕터 3 피날레 탈출 구현 4차",
       "url": "https://github.com/yuseongmok/Delivery-service/commit/823dae5dbfefbb69aa3e44ccaeb9d8b6afbbf9c4",
@@ -45450,52 +45496,6 @@
         "deletions": 7773,
         "meaningful_change": 53312,
         "meaningful_file_count": 58,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "3학년 4팀",
-      "repo": "yuseongmok/Delivery-service",
-      "branch": "main",
-      "sha": "d2ad172c46578e2e3082f24ee026b7574d976171",
-      "message": "[Fix] 핸드폰UI 고침 각종 버그 해결",
-      "url": "https://github.com/yuseongmok/Delivery-service/commit/d2ad172c46578e2e3082f24ee026b7574d976171",
-      "date": "2026-10-24T01:22:12Z",
-      "expectedGithub": "yuseongmok",
-      "actualGithub": "yuseongmok",
-      "gitAuthorName": "yuseongmok",
-      "gitAuthorEmail": "yousm112783@daum.net",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 62,
-        "additions": 60657,
-        "deletions": 11144,
-        "meaningful_change": 71721,
-        "meaningful_file_count": 46,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "3학년 4팀",
-      "repo": "yuseongmok/Delivery-service",
-      "branch": "main",
-      "sha": "76cce59ee5d92ca822b03299cd14fa506caf7d61",
-      "message": "[Feat] 마감 후 미션 제작, 피날레(마지막 배달)",
-      "url": "https://github.com/yuseongmok/Delivery-service/commit/76cce59ee5d92ca822b03299cd14fa506caf7d61",
-      "date": "2026-10-23T15:09:30Z",
-      "expectedGithub": "yuseongmok",
-      "actualGithub": "yuseongmok",
-      "gitAuthorName": "yuseongmok",
-      "gitAuthorEmail": "yousm112783@daum.net",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 234,
-        "additions": 94824,
-        "deletions": 11410,
-        "meaningful_change": 105587,
-        "meaningful_file_count": 136,
         "suspicious_score": 0,
         "judgment": "정상"
       }
