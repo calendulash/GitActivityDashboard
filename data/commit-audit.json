@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 12. 11. 06:25",
+  "updatedAt": "2026. 12. 11. 20:18",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -2310,6 +2310,29 @@
       "projectName": "3학년 3팀",
       "repo": "Taehyeon88/Graduation-project",
       "branch": "main",
+      "sha": "99c9587876eaa48a2ea1017c31ababb39b7514f0",
+      "message": "나머지 커밋",
+      "url": "https://github.com/Taehyeon88/Graduation-project/commit/99c9587876eaa48a2ea1017c31ababb39b7514f0",
+      "date": "2026-12-11T00:04:16Z",
+      "expectedGithub": "Taehyeon88",
+      "actualGithub": "Taehyeon88",
+      "gitAuthorName": "Taehyeon88",
+      "gitAuthorEmail": "Taehyeon5376@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 65,
+        "deletions": 6065,
+        "meaningful_change": 6130,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 3팀",
+      "repo": "Taehyeon88/Graduation-project",
+      "branch": "main",
       "sha": "86896c2507cbec4079f53340424eba8e5a0fa343",
       "message": "[Feat] 스테이지 2~6 콘텐츠 및 신교의 토템 정보 UI·발동 표시 추가",
       "url": "https://github.com/Taehyeon88/Graduation-project/commit/86896c2507cbec4079f53340424eba8e5a0fa343",
@@ -4581,29 +4604,6 @@
         "meaningful_file_count": 73,
         "suspicious_score": 35,
         "judgment": "확인필요"
-      }
-    },
-    {
-      "projectName": "3학년 3팀",
-      "repo": "Taehyeon88/Graduation-project",
-      "branch": "main",
-      "sha": "3ba83bb4430f8734f5a80ef68d9588283a3b5646",
-      "message": "[Pro Feat] 신 프로토타입 개발 중간 커밋1",
-      "url": "https://github.com/Taehyeon88/Graduation-project/commit/3ba83bb4430f8734f5a80ef68d9588283a3b5646",
-      "date": "2026-09-02T14:35:59Z",
-      "expectedGithub": "Taehyeon88",
-      "actualGithub": "Taehyeon88",
-      "gitAuthorName": "Taehyeon88",
-      "gitAuthorEmail": "Taehyeon5376@naver.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 300,
-        "additions": 15480,
-        "deletions": 31498,
-        "meaningful_change": 9385,
-        "meaningful_file_count": 176,
-        "suspicious_score": 0,
-        "judgment": "정상"
       }
     },
     {
@@ -41065,6 +41065,29 @@
       "projectName": "3학년 2팀",
       "repo": "Taehyeon88/Graduation-project",
       "branch": "main",
+      "sha": "99c9587876eaa48a2ea1017c31ababb39b7514f0",
+      "message": "나머지 커밋",
+      "url": "https://github.com/Taehyeon88/Graduation-project/commit/99c9587876eaa48a2ea1017c31ababb39b7514f0",
+      "date": "2026-12-11T00:04:16Z",
+      "expectedGithub": "Taehyeon88",
+      "actualGithub": "Taehyeon88",
+      "gitAuthorName": "Taehyeon88",
+      "gitAuthorEmail": "Taehyeon5376@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 65,
+        "deletions": 6065,
+        "meaningful_change": 6130,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 2팀",
+      "repo": "Taehyeon88/Graduation-project",
+      "branch": "main",
       "sha": "86896c2507cbec4079f53340424eba8e5a0fa343",
       "message": "[Feat] 스테이지 2~6 콘텐츠 및 신교의 토템 정보 UI·발동 표시 추가",
       "url": "https://github.com/Taehyeon88/Graduation-project/commit/86896c2507cbec4079f53340424eba8e5a0fa343",
@@ -43336,29 +43359,6 @@
         "meaningful_file_count": 73,
         "suspicious_score": 35,
         "judgment": "확인필요"
-      }
-    },
-    {
-      "projectName": "3학년 2팀",
-      "repo": "Taehyeon88/Graduation-project",
-      "branch": "main",
-      "sha": "3ba83bb4430f8734f5a80ef68d9588283a3b5646",
-      "message": "[Pro Feat] 신 프로토타입 개발 중간 커밋1",
-      "url": "https://github.com/Taehyeon88/Graduation-project/commit/3ba83bb4430f8734f5a80ef68d9588283a3b5646",
-      "date": "2026-09-02T14:35:59Z",
-      "expectedGithub": "Taehyeon88",
-      "actualGithub": "Taehyeon88",
-      "gitAuthorName": "Taehyeon88",
-      "gitAuthorEmail": "Taehyeon5376@naver.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 300,
-        "additions": 15480,
-        "deletions": 31498,
-        "meaningful_change": 9385,
-        "meaningful_file_count": 176,
-        "suspicious_score": 0,
-        "judgment": "정상"
       }
     },
     {
