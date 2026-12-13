@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 12. 13. 04:31",
+  "updatedAt": "2026. 12. 13. 17:17",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -38765,6 +38765,29 @@
       "projectName": "1학년 A반 1팀",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
       "branch": "main",
+      "sha": "0ec9d22d034716e87e442bd85e3c692e02f49d41",
+      "message": "무언가 여러가지 했었다 빌드 한거",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/0ec9d22d034716e87e442bd85e3c692e02f49d41",
+      "date": "2026-12-13T04:16:17Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 11,
+        "additions": 131859,
+        "deletions": 38912,
+        "meaningful_change": 170769,
+        "meaningful_file_count": 10,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
       "sha": "05ee076c12e1567d6a7b645a81c8ee503750bb72",
       "message": "Merge branch 'main' of https://github.com/chimchimjam377/TeamProject---Singularity-Thief",
       "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/05ee076c12e1567d6a7b645a81c8ee503750bb72",
@@ -41034,29 +41057,6 @@
         "deletions": 5,
         "meaningful_change": 3084,
         "meaningful_file_count": 14,
-        "suspicious_score": 0,
-        "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "1학년 A반 1팀",
-      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "branch": "main",
-      "sha": "33238dcdcf9ce4d57a01a9077b2bf6ad901b3f86",
-      "message": "[Feat] 공격 설명 추가",
-      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/33238dcdcf9ce4d57a01a9077b2bf6ad901b3f86",
-      "date": "2026-11-27T05:48:18Z",
-      "expectedGithub": "chimchimjam377",
-      "actualGithub": "chimchimjam377",
-      "gitAuthorName": "chimchimjam377",
-      "gitAuthorEmail": "chimchimjam377@gmail.com",
-      "verification": "verified",
-      "analysis": {
-        "changed_files": 6,
-        "additions": 2110,
-        "deletions": 1190,
-        "meaningful_change": 3300,
-        "meaningful_file_count": 6,
         "suspicious_score": 0,
         "judgment": "정상"
       }
