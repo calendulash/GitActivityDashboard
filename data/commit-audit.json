@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 12. 14. 09:12",
+  "updatedAt": "2026. 12. 14. 21:18",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -14050,13 +14050,13 @@
       "gitAuthorEmail": "cred821123@gmail.com",
       "verification": "mismatch",
       "analysis": {
-        "changed_files": 73,
-        "additions": 821048,
-        "deletions": 30241,
-        "meaningful_change": 851019,
-        "meaningful_file_count": 37,
-        "suspicious_score": 0,
-        "judgment": "정상"
+        "changed_files": 0,
+        "additions": 0,
+        "deletions": 0,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
       }
     },
     {
@@ -32256,6 +32256,29 @@
       "projectName": "1학년 B반 3팀",
       "repo": "Tiphe0821/GameProject_T3_1_B",
       "branch": "main",
+      "sha": "bf391b685a941a5b5a8dcee98bae992e0aba7d9b",
+      "message": "[add] 암호해독가 및 생물학자 일러 추가",
+      "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/bf391b685a941a5b5a8dcee98bae992e0aba7d9b",
+      "date": "2026-12-14T02:00:47Z",
+      "expectedGithub": "simo07d7PG",
+      "actualGithub": "chobin1253",
+      "gitAuthorName": "chobin1253",
+      "gitAuthorEmail": "dlchqls06@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 4,
+        "additions": 260,
+        "deletions": 0,
+        "meaningful_change": 0,
+        "meaningful_file_count": 2,
+        "suspicious_score": 35,
+        "judgment": "확인필요"
+      }
+    },
+    {
+      "projectName": "1학년 B반 3팀",
+      "repo": "Tiphe0821/GameProject_T3_1_B",
+      "branch": "main",
       "sha": "f495554c3b43725406f66ffedf4b1e492eb7b966",
       "message": "[Fix] 제작 시스템 수정",
       "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/f495554c3b43725406f66ffedf4b1e492eb7b966",
@@ -34527,29 +34550,6 @@
         "meaningful_file_count": 43,
         "suspicious_score": 0,
         "judgment": "정상"
-      }
-    },
-    {
-      "projectName": "1학년 B반 3팀",
-      "repo": "Tiphe0821/GameProject_T3_1_B",
-      "branch": "main",
-      "sha": "c8746990aca663bb0e8096676dfa3a8527daa666",
-      "message": "모듈형 3D 프린터 추가",
-      "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/c8746990aca663bb0e8096676dfa3a8527daa666",
-      "date": "2026-10-07T16:47:00Z",
-      "expectedGithub": "simo07d7PG",
-      "actualGithub": "ih551311",
-      "gitAuthorName": "ih551311",
-      "gitAuthorEmail": "ih551311@gmail.com",
-      "verification": "mismatch",
-      "analysis": {
-        "changed_files": 7,
-        "additions": 1720,
-        "deletions": 0,
-        "meaningful_change": 0,
-        "meaningful_file_count": 1,
-        "suspicious_score": 35,
-        "judgment": "확인필요"
       }
     },
     {
