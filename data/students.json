@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 18. 05:31",
+  "updatedAt": "2026. 12. 18. 09:01",
   "students": [
     {
       "name": "2학년 1팀",
@@ -87,8 +87,8 @@
       "lastCommit": "8일 전",
       "status": "inactive",
       "weekly": [
-        0,
-        4,
+        1,
+        3,
         2,
         1,
         2,
@@ -104,7 +104,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -220,13 +220,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "17일 전",
+          "time": "18일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "17일 전",
+          "time": "18일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -349,8 +349,8 @@
       "weekly": [
         2,
         19,
-        30,
-        11,
+        31,
+        10,
         0,
         5,
         0
@@ -401,8 +401,8 @@
       "weekly": [
         0,
         0,
-        32,
-        6,
+        34,
+        4,
         1,
         0,
         0
