@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 20. 00:24",
+  "updatedAt": "2026. 12. 20. 04:30",
   "students": [
     {
       "name": "2학년 1팀",
@@ -39,8 +39,8 @@
         0,
         6,
         0,
-        6,
-        52,
+        13,
+        45,
         8
       ],
       "recent": [
@@ -122,7 +122,7 @@
         },
         {
           "message": "[Update] Unity 6 버전 업그레이드",
-          "time": "25일 전",
+          "time": "26일 전",
           "sha": "b4faa2b",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4faa2b39ca7ff46d1af1410cd614c557475fe80"
         }
@@ -188,7 +188,7 @@
       "repo": "23jihwan/7_tim",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "8일 전",
+      "lastCommit": "9일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -202,13 +202,13 @@
       "recent": [
         {
           "message": "스테이지 수정",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "71c2836",
           "url": "https://github.com/23jihwan/7_tim/commit/71c2836b4517cb3ce6dce903a154911a8b02fbe5"
         },
         {
           "message": "빌드 완료",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "776ea34",
           "url": "https://github.com/23jihwan/7_tim/commit/776ea341c4155616b3a599b41c890340a2d48cb1"
         },
@@ -532,13 +532,13 @@
         },
         {
           "message": "[Feat] 무룡산 수정",
-          "time": "30일 전",
+          "time": "31일 전",
           "sha": "fab0039",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/fab0039e0c07e80ebda8ca822624baf89fe70964"
         },
         {
           "message": "[Feat] 동굴 입구 표시",
-          "time": "30일 전",
+          "time": "31일 전",
           "sha": "6e025d1",
           "url": "https://github.com/jeonghyerin002/2026_2TeamProject/commit/6e025d16abd7ac00559a04de56804c7d0568ea1f"
         }
@@ -552,7 +552,7 @@
       "repo": "qkrgml59/2026_2_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "53일 전",
+      "lastCommit": "54일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -566,19 +566,19 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "53일 전",
+          "time": "54일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
         {
           "message": "[Feat] 맵 타일맵 적용 완료",
-          "time": "53일 전",
+          "time": "54일 전",
           "sha": "c3b9768",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/c3b9768ba9ea2adf183e501e6181bc097f01c2d3"
         },
         {
           "message": "[Assets] 타일맵 에셋 추가 및 팔레트 등록",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "e565616",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/e565616a44b8a42cd5d678c99eb68104688ea684"
         },
@@ -624,7 +624,7 @@
         },
         {
           "message": "[Feat] NPC 대화 목소리·폭탄 폭발 효과음 추가 및 마룡의 심장 아이콘 연결 (#123)",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "a667353",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/a6673530ee97eb44c46a4337f4f617d9872d32ad"
         },
@@ -840,7 +840,7 @@
         },
         {
           "message": "[Refactor] 애니메이션 핸들러-플레이어 컨트롤러 연결, ch1 player object off",
-          "time": "17일 전",
+          "time": "18일 전",
           "sha": "18ea25e",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/18ea25ea7b09f6384e74a06484ff69251e563a87"
         }
@@ -854,12 +854,12 @@
       "repo": "hoshinouhee123/gacha-game-teamplay",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "33일 전",
+      "lastCommit": "34일 전",
       "status": "inactive",
       "weekly": [
         8,
-        2,
-        4,
+        3,
+        3,
         0,
         0,
         0,
@@ -868,7 +868,7 @@
       "recent": [
         {
           "message": "[Feat] ui 작업, 블러 효과 추가",
-          "time": "33일 전",
+          "time": "34일 전",
           "sha": "8f53673",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/8f536730ec4619fb1799d24a7cdf217619e4fcaa"
         },
@@ -886,7 +886,7 @@
         },
         {
           "message": "[Feat] 편성 씬 및 편성 기능 추가",
-          "time": "34일 전",
+          "time": "35일 전",
           "sha": "8c8ca3e",
           "url": "https://github.com/hoshinouhee123/gacha-game-teamplay/commit/8c8ca3eead2d18aefc07bb52de9ca1534b8354af"
         },
@@ -926,25 +926,25 @@
         },
         {
           "message": "스테이지 A",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "1e182e2",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/1e182e237c6132f0a76b27ae8019f2552409b906"
         },
         {
           "message": "스테이지 C 배치 추가",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "4d256fc",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/4d256fc7e84e6967bb23d4bb30ab86646e43a5dd"
         },
         {
           "message": "Merge branch 'main' of https://github.com/chimchimjam377/TeamProject---Singularity-Thief",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "5a4a78b",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/5a4a78b3f7f6238584a4781b4e2cd8b760b4c6c8"
         },
         {
           "message": "스테이지 C",
-          "time": "8일 전",
+          "time": "9일 전",
           "sha": "a6dde4f",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/a6dde4fc2e8af93b9b94114b51f1ee391fdffeba"
         }
@@ -965,8 +965,8 @@
         0,
         6,
         0,
-        6,
-        52,
+        13,
+        45,
         8
       ],
       "recent": [
