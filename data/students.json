@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 20. 10:32",
+  "updatedAt": "2026. 12. 20. 16:03",
   "students": [
     {
       "name": "2학년 1팀",
@@ -140,11 +140,11 @@
       "status": "inactive",
       "weekly": [
         0,
-        5,
-        8,
+        6,
+        7,
         0,
-        0,
-        9,
+        2,
+        7,
         0
       ],
       "recent": [
@@ -240,7 +240,7 @@
       "repo": "esuvean/PRESS-START_",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "12일 전",
+      "lastCommit": "13일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -254,13 +254,13 @@
       "recent": [
         {
           "message": "[Feat] 버그 수정함",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "3591652",
           "url": "https://github.com/esuvean/PRESS-START_/commit/35916522288066803c56a398a49caff7f83ac9a7"
         },
         {
           "message": "[Feat] 전체적인 사운드 조정",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "7adf286",
           "url": "https://github.com/esuvean/PRESS-START_/commit/7adf286636b94c08498dce437a7ac7cb15266fa3"
         },
@@ -278,7 +278,7 @@
         },
         {
           "message": "[Feat] 챕터5 미니게임 실패 연출 넣기",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "7bf0ae5",
           "url": "https://github.com/esuvean/PRESS-START_/commit/7bf0ae5d195be6f9bdf82a2af3c1d1cdd8fc26fc"
         }
@@ -292,12 +292,12 @@
       "repo": "Sine-aw/nohesitate",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "15일 전",
+      "lastCommit": "16일 전",
       "status": "inactive",
       "weekly": [
-        0,
+        1,
         2,
-        20,
+        19,
         0,
         7,
         0,
@@ -306,19 +306,19 @@
       "recent": [
         {
           "message": "1 fix",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "5a949ac",
           "url": "https://github.com/Sine-aw/nohesitate/commit/5a949acce7682478b2218692e91c0aa9b74df5d5"
         },
         {
           "message": "Merge branch 'main' of https://github.com/Sine-aw/nohesitate",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "14c40e7",
           "url": "https://github.com/Sine-aw/nohesitate/commit/14c40e717f9dac7f5e5247eb75179d0c721208e7"
         },
         {
           "message": "Audio Fix",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "f934312",
           "url": "https://github.com/Sine-aw/nohesitate/commit/f9343122ef17acdd921dfebbe2a2cdd0fd345d43"
         },
@@ -344,7 +344,7 @@
       "repo": "simo07d7PG/Team_JJAMBBAP",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "12일 전",
+      "lastCommit": "13일 전",
       "status": "inactive",
       "weekly": [
         2,
@@ -358,19 +358,19 @@
       "recent": [
         {
           "message": "[Feat] 우유 스팀을 거품 연타 → 온도 바늘 맞추기 두 단계로 단순화",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "69298c6",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/69298c6b29903bb26d5434f6e6bc3f4c2d75ac99"
         },
         {
           "message": "[Feat] 카페 계산대와 픽업 구역 장식을 팀원 모델로 교체",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "464d5d1",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/464d5d1c59ce8ee02d19c16edb8f3bd8a2bb68fa"
         },
         {
           "message": "[Feat] 미니게임 소품을 팀원 개정 모델로 교체",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "7cbac5f",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/7cbac5fd42fb53c946e4b1ae57df644a02f8bd88"
         },
@@ -416,19 +416,19 @@
         },
         {
           "message": "[Chore] 빌드 시 모든 값 초기화 ( 유저 세팅)",
-          "time": "29일 전",
+          "time": "30일 전",
           "sha": "3358cc0",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/3358cc0f6a39464513cd411a7f69318035fffe69"
         },
         {
           "message": "[Feat]  최초 실행시 데이터 초기화 기능 ( 빌드한 파일에서 )",
-          "time": "29일 전",
+          "time": "30일 전",
           "sha": "7d5702d",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/7d5702dee1299b33b644ad9e477436b764469074"
         },
         {
           "message": "[Fix] 프로젝트 빌드 시 화면 설정",
-          "time": "29일 전",
+          "time": "30일 전",
           "sha": "5d0abc1",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/5d0abc157afbd7b96a7497e29b63ea2b855e5549"
         },
@@ -474,7 +474,7 @@
         },
         {
           "message": "[Feat] 물고기 10종 이미지 추가",
-          "time": "36일 전",
+          "time": "37일 전",
           "sha": "d4f5d61",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/d4f5d61b0ceeaf64bee25e1be1ccb310513a2da8"
         },
@@ -822,7 +822,7 @@
         },
         {
           "message": "[Fix] 빌드 실패 오류 수정, 점프 애니메이션 조건 변경",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "54cbe8d",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/54cbe8d476c039ee9c311eec6984f15c08d48614"
         },
@@ -904,23 +904,23 @@
       "team": "chimchimjam377",
       "github": "chimchimjam377",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
-      "commits": 1,
-      "activeDays": 1,
-      "lastCommit": "6일 전",
+      "commits": 0,
+      "activeDays": 0,
+      "lastCommit": "7일 전",
       "status": "watch",
       "weekly": [
         0,
         0,
         0,
-        4,
+        7,
+        21,
         23,
-        23,
-        1
+        0
       ],
       "recent": [
         {
           "message": "무언가 여러가지 했었다 빌드 한거",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "0ec9d22",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/0ec9d22d034716e87e442bd85e3c692e02f49d41"
         },
@@ -1014,11 +1014,11 @@
       "status": "inactive",
       "weekly": [
         0,
-        5,
-        8,
+        6,
+        7,
         0,
-        0,
-        9,
+        2,
+        7,
         0
       ],
       "recent": [
