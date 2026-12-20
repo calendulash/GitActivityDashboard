@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 21. 02:52",
+  "updatedAt": "2026. 12. 21. 06:10",
   "students": [
     {
       "name": "2학년 1팀",
@@ -122,7 +122,7 @@
         },
         {
           "message": "[Update] Unity 6 버전 업그레이드",
-          "time": "26일 전",
+          "time": "27일 전",
           "sha": "b4faa2b",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4faa2b39ca7ff46d1af1410cd614c557475fe80"
         }
@@ -174,7 +174,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 보강 작업중",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "11bb346",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6"
         }
@@ -188,7 +188,7 @@
       "repo": "23jihwan/7_tim",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "9일 전",
+      "lastCommit": "10일 전",
       "status": "inactive",
       "weekly": [
         1,
@@ -202,7 +202,7 @@
       "recent": [
         {
           "message": "스테이지 수정",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "71c2836",
           "url": "https://github.com/23jihwan/7_tim/commit/71c2836b4517cb3ce6dce903a154911a8b02fbe5"
         },
@@ -504,8 +504,8 @@
       "status": "inactive",
       "weekly": [
         0,
-        1,
-        9,
+        4,
+        6,
         0,
         3,
         0,
@@ -552,7 +552,7 @@
       "repo": "qkrgml59/2026_2_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "54일 전",
+      "lastCommit": "55일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -566,7 +566,7 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
@@ -1048,7 +1048,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 보강 작업중",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "11bb346",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6"
         }
