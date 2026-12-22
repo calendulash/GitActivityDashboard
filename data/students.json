@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 23. 03:05",
+  "updatedAt": "2026. 12. 23. 08:02",
   "students": [
     {
       "name": "2학년 1팀",
@@ -30,8 +30,8 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 8,
-      "activeDays": 2,
+      "commits": 5,
+      "activeDays": 1,
       "lastCommit": "6일 전",
       "status": "watch",
       "weekly": [
@@ -39,9 +39,9 @@
         4,
         2,
         5,
-        45,
-        8,
-        8
+        47,
+        9,
+        5
       ],
       "recent": [
         {
@@ -91,8 +91,8 @@
         1,
         2,
         2,
-        0,
-        2,
+        1,
+        1,
         0
       ],
       "recent": [
@@ -104,7 +104,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -122,7 +122,7 @@
         },
         {
           "message": "[Update] Unity 6 버전 업그레이드",
-          "time": "28일 전",
+          "time": "29일 전",
           "sha": "b4faa2b",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/b4faa2b39ca7ff46d1af1410cd614c557475fe80"
         }
@@ -174,7 +174,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 보강 작업중",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "11bb346",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6"
         }
@@ -220,13 +220,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "22일 전",
+          "time": "23일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "22일 전",
+          "time": "23일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -347,8 +347,8 @@
       "lastCommit": "15일 전",
       "status": "inactive",
       "weekly": [
-        11,
-        8,
+        14,
+        5,
         41,
         0,
         5,
@@ -552,7 +552,7 @@
       "repo": "qkrgml59/2026_2_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "56일 전",
+      "lastCommit": "57일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -566,7 +566,7 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "56일 전",
+          "time": "57일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
@@ -956,8 +956,8 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 8,
-      "activeDays": 2,
+      "commits": 5,
+      "activeDays": 1,
       "lastCommit": "6일 전",
       "status": "watch",
       "weekly": [
@@ -965,9 +965,9 @@
         4,
         2,
         5,
-        45,
-        8,
-        8
+        47,
+        9,
+        5
       ],
       "recent": [
         {
@@ -1048,7 +1048,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 보강 작업중",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "11bb346",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6"
         }
