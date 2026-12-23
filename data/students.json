@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 23. 08:02",
+  "updatedAt": "2026. 12. 23. 12:19",
   "students": [
     {
       "name": "2학년 1팀",
@@ -39,8 +39,8 @@
         4,
         2,
         5,
-        47,
-        9,
+        49,
+        7,
         5
       ],
       "recent": [
@@ -344,11 +344,11 @@
       "repo": "simo07d7PG/Team_JJAMBBAP",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "15일 전",
+      "lastCommit": "16일 전",
       "status": "inactive",
       "weekly": [
-        14,
-        5,
+        17,
+        2,
         41,
         0,
         5,
@@ -358,31 +358,31 @@
       "recent": [
         {
           "message": "[Feat] 우유 스팀을 거품 연타 → 온도 바늘 맞추기 두 단계로 단순화",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "69298c6",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/69298c6b29903bb26d5434f6e6bc3f4c2d75ac99"
         },
         {
           "message": "[Feat] 카페 계산대와 픽업 구역 장식을 팀원 모델로 교체",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "464d5d1",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/464d5d1c59ce8ee02d19c16edb8f3bd8a2bb68fa"
         },
         {
           "message": "[Feat] 미니게임 소품을 팀원 개정 모델로 교체",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "7cbac5f",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/7cbac5fd42fb53c946e4b1ae57df644a02f8bd88"
         },
         {
           "message": "[Feat] F10 개발자 대시보드 추가",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "9a7db74",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/9a7db747668143c571f4542f077e932da294bde2"
         },
         {
           "message": "[Feat] 탬핑을 수평 맞추기 → 압력 맞추기 두 단계로 단순화",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "0b1df2e",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/0b1df2ee6d6c828d6acbf4fc83bb31ea168512fb"
         }
@@ -416,25 +416,25 @@
         },
         {
           "message": "[Chore] 빌드 시 모든 값 초기화 ( 유저 세팅)",
-          "time": "32일 전",
+          "time": "33일 전",
           "sha": "3358cc0",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/3358cc0f6a39464513cd411a7f69318035fffe69"
         },
         {
           "message": "[Feat]  최초 실행시 데이터 초기화 기능 ( 빌드한 파일에서 )",
-          "time": "32일 전",
+          "time": "33일 전",
           "sha": "7d5702d",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/7d5702dee1299b33b644ad9e477436b764469074"
         },
         {
           "message": "[Fix] 프로젝트 빌드 시 화면 설정",
-          "time": "32일 전",
+          "time": "33일 전",
           "sha": "5d0abc1",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/5d0abc157afbd7b96a7497e29b63ea2b855e5549"
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "32일 전",
+          "time": "33일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -660,8 +660,8 @@
       "status": "inactive",
       "weekly": [
         13,
-        19,
-        41,
+        25,
+        35,
         7,
         1,
         5,
@@ -809,8 +809,8 @@
         11,
         10,
         1,
-        2,
-        2,
+        3,
+        1,
         0
       ],
       "recent": [
@@ -822,7 +822,7 @@
         },
         {
           "message": "[Fix] 빌드 실패 오류 수정, 점프 애니메이션 조건 변경",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "54cbe8d",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/54cbe8d476c039ee9c311eec6984f15c08d48614"
         },
@@ -857,7 +857,7 @@
       "lastCommit": "37일 전",
       "status": "inactive",
       "weekly": [
-        6,
+        1,
         6,
         0,
         0,
@@ -912,9 +912,9 @@
         0,
         0,
         0,
-        17,
+        19,
         21,
-        13,
+        11,
         0
       ],
       "recent": [
@@ -965,8 +965,8 @@
         4,
         2,
         5,
-        47,
-        9,
+        49,
+        7,
         5
       ],
       "recent": [

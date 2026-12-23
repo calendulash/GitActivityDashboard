@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026. 12. 23. 08:02",
+  "updatedAt": "2026. 12. 23. 12:19",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
@@ -14050,13 +14050,13 @@
       "gitAuthorEmail": "cred821123@gmail.com",
       "verification": "mismatch",
       "analysis": {
-        "changed_files": 0,
-        "additions": 0,
-        "deletions": 0,
-        "meaningful_change": 0,
-        "meaningful_file_count": 0,
-        "suspicious_score": 80,
-        "judgment": "뻥의심"
+        "changed_files": 73,
+        "additions": 821048,
+        "deletions": 30241,
+        "meaningful_change": 851019,
+        "meaningful_file_count": 37,
+        "suspicious_score": 0,
+        "judgment": "정상"
       }
     },
     {
