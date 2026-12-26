@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 26. 10:45",
+  "updatedAt": "2026. 12. 26. 16:55",
   "students": [
     {
       "name": "2학년 1팀",
@@ -110,7 +110,7 @@
         },
         {
           "message": "[Fix] 오브젝트 위치 수정",
-          "time": "25일 전",
+          "time": "26일 전",
           "sha": "1164e1e",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/1164e1e788d8962da0f4020b2d5004de754b1d1f"
         },
@@ -168,7 +168,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 및 피날레 보강",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "7852b28",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/7852b2842e214fcf67e818d89a91f3e075d1b60f"
         },
@@ -240,7 +240,7 @@
       "repo": "esuvean/PRESS-START_",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "18일 전",
+      "lastCommit": "19일 전",
       "status": "inactive",
       "weekly": [
         4,
@@ -254,13 +254,13 @@
       "recent": [
         {
           "message": "[Feat] 버그 수정함",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "3591652",
           "url": "https://github.com/esuvean/PRESS-START_/commit/35916522288066803c56a398a49caff7f83ac9a7"
         },
         {
           "message": "[Feat] 전체적인 사운드 조정",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "7adf286",
           "url": "https://github.com/esuvean/PRESS-START_/commit/7adf286636b94c08498dce437a7ac7cb15266fa3"
         },
@@ -272,13 +272,13 @@
         },
         {
           "message": "[Feat] 업적UI적용 1차",
-          "time": "22일 전",
+          "time": "23일 전",
           "sha": "6ac68e2",
           "url": "https://github.com/esuvean/PRESS-START_/commit/6ac68e2bcd5c9f7975e66917d416fbffd3476612"
         },
         {
           "message": "[Feat] 챕터5 미니게임 실패 연출 넣기",
-          "time": "24일 전",
+          "time": "25일 전",
           "sha": "7bf0ae5",
           "url": "https://github.com/esuvean/PRESS-START_/commit/7bf0ae5d195be6f9bdf82a2af3c1d1cdd8fc26fc"
         }
@@ -292,11 +292,11 @@
       "repo": "Sine-aw/nohesitate",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "21일 전",
+      "lastCommit": "22일 전",
       "status": "inactive",
       "weekly": [
-        1,
-        21,
+        2,
+        20,
         0,
         7,
         0,
@@ -306,19 +306,19 @@
       "recent": [
         {
           "message": "1 fix",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "5a949ac",
           "url": "https://github.com/Sine-aw/nohesitate/commit/5a949acce7682478b2218692e91c0aa9b74df5d5"
         },
         {
           "message": "Merge branch 'main' of https://github.com/Sine-aw/nohesitate",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "14c40e7",
           "url": "https://github.com/Sine-aw/nohesitate/commit/14c40e717f9dac7f5e5247eb75179d0c721208e7"
         },
         {
           "message": "Audio Fix",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "f934312",
           "url": "https://github.com/Sine-aw/nohesitate/commit/f9343122ef17acdd921dfebbe2a2cdd0fd345d43"
         },
@@ -344,7 +344,7 @@
       "repo": "simo07d7PG/Team_JJAMBBAP",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "18일 전",
+      "lastCommit": "19일 전",
       "status": "inactive",
       "weekly": [
         19,
@@ -358,19 +358,19 @@
       "recent": [
         {
           "message": "[Feat] 우유 스팀을 거품 연타 → 온도 바늘 맞추기 두 단계로 단순화",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "69298c6",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/69298c6b29903bb26d5434f6e6bc3f4c2d75ac99"
         },
         {
           "message": "[Feat] 카페 계산대와 픽업 구역 장식을 팀원 모델로 교체",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "464d5d1",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/464d5d1c59ce8ee02d19c16edb8f3bd8a2bb68fa"
         },
         {
           "message": "[Feat] 미니게임 소품을 팀원 개정 모델로 교체",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "7cbac5f",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/7cbac5fd42fb53c946e4b1ae57df644a02f8bd88"
         },
@@ -399,8 +399,8 @@
       "lastCommit": "24일 전",
       "status": "inactive",
       "weekly": [
-        0,
-        38,
+        4,
+        34,
         0,
         1,
         0,
@@ -416,19 +416,19 @@
         },
         {
           "message": "[Chore] 빌드 시 모든 값 초기화 ( 유저 세팅)",
-          "time": "35일 전",
+          "time": "36일 전",
           "sha": "3358cc0",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/3358cc0f6a39464513cd411a7f69318035fffe69"
         },
         {
           "message": "[Feat]  최초 실행시 데이터 초기화 기능 ( 빌드한 파일에서 )",
-          "time": "35일 전",
+          "time": "36일 전",
           "sha": "7d5702d",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/7d5702dee1299b33b644ad9e477436b764469074"
         },
         {
           "message": "[Fix] 프로젝트 빌드 시 화면 설정",
-          "time": "35일 전",
+          "time": "36일 전",
           "sha": "5d0abc1",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/5d0abc157afbd7b96a7497e29b63ea2b855e5549"
         },
@@ -474,7 +474,7 @@
         },
         {
           "message": "[Feat] 물고기 10종 이미지 추가",
-          "time": "42일 전",
+          "time": "43일 전",
           "sha": "d4f5d61",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/d4f5d61b0ceeaf64bee25e1be1ccb310513a2da8"
         },
@@ -604,7 +604,7 @@
       "repo": "JungYS24/Tricky-Yacht",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "25일 전",
+      "lastCommit": "26일 전",
       "status": "inactive",
       "weekly": [
         1,
@@ -618,7 +618,7 @@
       "recent": [
         {
           "message": "Merge pull request #124 from JungYS24/develop",
-          "time": "25일 전",
+          "time": "26일 전",
           "sha": "c69ef29",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/c69ef2939bf5153f26291b9d379dbfac2bf9bfc6"
         },
@@ -822,7 +822,7 @@
         },
         {
           "message": "[Fix] 빌드 실패 오류 수정, 점프 애니메이션 조건 변경",
-          "time": "16일 전",
+          "time": "17일 전",
           "sha": "54cbe8d",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/54cbe8d476c039ee9c311eec6984f15c08d48614"
         },
@@ -906,21 +906,21 @@
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "12일 전",
+      "lastCommit": "13일 전",
       "status": "inactive",
       "weekly": [
         0,
         0,
-        0,
+        4,
         22,
-        28,
+        24,
         1,
         0
       ],
       "recent": [
         {
           "message": "무언가 여러가지 했었다 빌드 한거",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "0ec9d22",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/0ec9d22d034716e87e442bd85e3c692e02f49d41"
         },
@@ -1042,7 +1042,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 및 피날레 보강",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "7852b28",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/7852b2842e214fcf67e818d89a91f3e075d1b60f"
         },
