@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 28. 06:07",
+  "updatedAt": "2026. 12. 28. 09:45",
   "students": [
     {
       "name": "2학년 1팀",
@@ -38,8 +38,8 @@
         0,
         6,
         0,
-        13,
-        45,
+        15,
+        43,
         8,
         0
       ],
@@ -104,7 +104,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -139,7 +139,7 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        7,
+        6,
         6,
         0,
         2,
@@ -193,8 +193,8 @@
       "weekly": [
         2,
         1,
-        0,
         3,
+        0,
         3,
         0,
         0
@@ -220,13 +220,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "27일 전",
+          "time": "28일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "27일 전",
+          "time": "28일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -434,7 +434,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "37일 전",
+          "time": "38일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -659,7 +659,7 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        18,
+        17,
         49,
         4,
         5,
@@ -912,8 +912,8 @@
         0,
         0,
         9,
-        21,
-        21,
+        22,
+        20,
         0,
         0
       ],
@@ -964,8 +964,8 @@
         0,
         6,
         0,
-        13,
-        45,
+        15,
+        43,
         8,
         0
       ],
@@ -1013,7 +1013,7 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        7,
+        6,
         6,
         0,
         2,
