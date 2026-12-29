@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 29. 03:19",
+  "updatedAt": "2026. 12. 29. 10:52",
   "students": [
     {
       "name": "2학년 1팀",
@@ -104,7 +104,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -174,7 +174,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 보강 작업중",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "11bb346",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6"
         }
@@ -220,13 +220,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "28일 전",
+          "time": "29일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "28일 전",
+          "time": "29일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -376,13 +376,13 @@
         },
         {
           "message": "[Feat] F10 개발자 대시보드 추가",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "9a7db74",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/9a7db747668143c571f4542f077e932da294bde2"
         },
         {
           "message": "[Feat] 탬핑을 수평 맞추기 → 압력 맞추기 두 단계로 단순화",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "0b1df2e",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/0b1df2ee6d6c828d6acbf4fc83bb31ea168512fb"
         }
@@ -399,8 +399,8 @@
       "lastCommit": "27일 전",
       "status": "inactive",
       "weekly": [
-        20,
-        18,
+        24,
+        14,
         0,
         1,
         0,
@@ -434,7 +434,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "38일 전",
+          "time": "39일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -503,8 +503,8 @@
       "lastCommit": "22일 전",
       "status": "inactive",
       "weekly": [
-        4,
-        6,
+        5,
+        5,
         0,
         3,
         0,
@@ -552,7 +552,7 @@
       "repo": "qkrgml59/2026_2_TeamProject",
       "commits": 0,
       "activeDays": 0,
-      "lastCommit": "62일 전",
+      "lastCommit": "63일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -566,7 +566,7 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "62일 전",
+          "time": "63일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
@@ -805,8 +805,8 @@
       "lastCommit": "19일 전",
       "status": "inactive",
       "weekly": [
-        0,
-        21,
+        7,
+        14,
         0,
         3,
         2,
@@ -1048,7 +1048,7 @@
         },
         {
           "message": "[Feat] 3챕터 미션 보강 작업중",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "11bb346",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6"
         }
